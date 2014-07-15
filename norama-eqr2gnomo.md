@@ -9,7 +9,7 @@ The norama-eqr2gnomo can be used with the following parameters :
 	--equirectangular -e
 	
 	The path of the equirectangular image file. Default is [input.png]
-
+&nbsp;
 
 	--gnomonic -g
 	--width -w
