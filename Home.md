@@ -4,7 +4,7 @@ This software suite offers tools for numerical panoramas manipulation. Mainly ba
 
 ## Presentation
 
-Each tool of the norama-suite are presented here taking the problem they solve as a documentation framework.
+Each tool of the norama-suite are presented here considering the problem they solve as their a documentation framework. A page is dedicated for each tool provided by the norama-suite.
 
 ## Dependencies and compilation
 
