@@ -8,7 +8,8 @@ Each tool of the norama-suite are presented here considering the problem they so
 
 Projection tools :
 
-[norama-eqr2gnomo](norama-eqr2gnomo) <br>
+[norama-eqr2gnomo](norama-eqr2gnomo)
+
 [norama-gnomo2eqr](norama-gnomo2eqr)
 
 ## Dependencies and compilation
