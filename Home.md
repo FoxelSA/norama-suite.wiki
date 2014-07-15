@@ -18,4 +18,8 @@ To build the binaries using make, use the command :
 
 	make clean && make all
 
+To generate the documentation, use the command : 
+
+	make documentation
+
 When documentation is generated, the previous one is preliminary removed.
