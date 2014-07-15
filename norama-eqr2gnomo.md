@@ -4,7 +4,7 @@ The norama-eqr2gnomo software provides the possibility to extract rectlinear map
 
 ## Usage
 
-The norama-eqr2gnomo expect the following parameters. Starting with the stream parameters :
+The norama-eqr2gnomo expect the following parameters that have each a default value. Starting with the stream parameters :
 
 	--equirectangular -e
 	
@@ -39,7 +39,7 @@ Interpolation method parameter :
 	
 	Interpolation method : bilinear, bicubic or bipentic. Default is [bicubic].
 
-
+The software execution speed depends mostly on the size of the created image and the selected interpolation method.
 
 ## Demonstration
 
