@@ -31,7 +31,7 @@ Gnomonic projection parameters :
 	--apperture-horizontal -a, --apperture-vertical -b
 	
 	Half horizontal and vertical appertures, in degrees, of the gnomonic projection. 
-	Default is [40,40].
+	Default is [45,45].
 
 Interpolation method parameter :
 
