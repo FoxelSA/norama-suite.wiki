@@ -26,7 +26,7 @@ Gnomonic projection parameters :
 	
 	Horizontal and vertical angles, in degrees, of the center of the rectilinear 
 	image. Considering the standard equirectangular angle definition, the horizontal 
-	origin correspond to the left edge of the mapping. Default is [0,0].
+	origin correspond to the left edge of the equirectangular mapping. Default is [0,0].
 
 	--apperture-horizontal -a, --apperture-vertical -b
 	
