@@ -9,11 +9,11 @@ The norama-eqr2gnomo software provides the possibility to extract rectlinear map
 _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_equirectangular.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_equirectangular.jpg?raw=true"height="256" width="512"> 
 </p>
 
 <p align="center">
-<img src="https://github.com/FoxelSA/libgnomonic/blob/master/doc/img/demo_rectilinear.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear.jpg?raw=true"height="256" width="512"> 
 </p>
 
 ## Compilation
