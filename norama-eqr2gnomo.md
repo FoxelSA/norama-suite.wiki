@@ -6,4 +6,4 @@ The norama-eqr2gnomo software provides the possibility to extract rectlinear map
 
 The software binary can be build using its specific makefile by simply typing :
 
- make clean && make all
+	make clean && make all
