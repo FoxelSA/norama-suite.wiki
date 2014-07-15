@@ -63,6 +63,12 @@ and the following edited rectilinear image with its alpha channel grayscale imag
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear-mask.jpg?raw=true"height="256" width="256"> 
 </p>
 
+the following result is obtained using norama-gnomo2eqr : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_equirectangular-corr.jpg?raw=true"height="256" width="512"> 
+</p>
+
 Any kind of angular parameters, in the defined ranges, can be used to extract rectilinear mapping.
 
 ## Compilation
