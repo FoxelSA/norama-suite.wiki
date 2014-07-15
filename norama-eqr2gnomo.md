@@ -12,6 +12,8 @@ The software results are illustrated using the following equirectangular mapping
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_equirectangular.jpg?raw=true"height="256" width="512"> 
 </p>
 
+Considering specific angular and apparture parameters, a rectilinear mapping is extracted through gnomonic reprojection :
+
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear.jpg?raw=true"height="256" width="256"> 
 </p>
