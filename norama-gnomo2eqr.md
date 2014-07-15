@@ -12,7 +12,8 @@ The norama-gnomo2eqr expect the following parameters that have each a default va
 
 	--mask -m
 
-	Path of the rectilinear grayscale input image containing the alpha mask. Default is [mask.png].
+	Path of the rectilinear grayscale input image containing the alpha mask. Default 
+	is [mask.png].
 
 	--rectilinear -r
 	
