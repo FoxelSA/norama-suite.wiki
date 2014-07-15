@@ -18,6 +18,8 @@ Considering specific angular and apparture parameters, a rectilinear mapping is 
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear.jpg?raw=true"height="256" width="256"> 
 </p>
 
+Any kind of angular parameters, in the defined ranges, can be used to extract rectilinear reprojection.
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing :
