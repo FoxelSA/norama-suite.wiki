@@ -6,7 +6,7 @@ The norama-eqr2gnomo software provides the possibility to extract rectlinear map
 
 ## Demonstration
 
-The software results are illustrated using the following equirectangular mapping of a panorama taken with the [http://www3.elphel.com/eyesis-4pi|Eyesis4Pi] _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
+The software results are illustrated using the following equirectangular mapping of a panorama taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_equirectangular.jpg?raw=true"height="256" width="512"> 
