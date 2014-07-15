@@ -69,7 +69,7 @@ the following result is obtained using norama-gnomo2eqr :
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_equirectangular-corr.jpg?raw=true"height="256" width="512"> 
 </p>
 
-Any kind of angular parameters, in the defined ranges, can be used to extract rectilinear mapping.
+One understand easely that the gnomonic projection parameters have to be same as the parameters used to extract the rectilinear image.
 
 ## Compilation
 
