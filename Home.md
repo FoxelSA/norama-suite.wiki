@@ -6,7 +6,7 @@ This software suite offers tools for numerical panoramas manipulation. Mainly ba
 
 ## Dependencies and compilation
 
-The libgnomonic require the GNU gcc compiler and make to build the binaries. The documentation is generate using doxygen through make.
+The norama-suite require the GNU gcc compiler and make to build the binaries. Detailed dependencies can be found in [copyright](COPYRIGHT.md) file. The documentation is generate using doxygen through make.
 
 To build the binaries using make, use the command : 
 
