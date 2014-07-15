@@ -2,6 +2,8 @@
 
 The norama-gnomo2eqr software invert the transformation performed by norama-eqr2gnomo. It takes an entire equirectangular mapping and reproject the content of the rectilinear mapping back into the panorama. It provides a way of editing panorama without having to deal with the equirectangular mapping distortions.
 
+A grayscale image, containing the rectilinear alpha channel, is used to perform the inverted gnomonic projection. This mask has to be the same size as the rectilinear image.
+
 ## Usage
 
 The norama-gnomo2eqr expect the following parameters that have each a default value. Starting with the stream parameters :
@@ -48,14 +50,17 @@ The software execution speed depends mostly on the size of the created image and
 
 The software results are illustrated using the following equirectangular mapping of a panorama taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
 
+Considering the following equirectangular mapping of a panorama taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
+
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_equirectangular.jpg?raw=true"height="256" width="512"> 
 </p>
 
-Considering specific angular and apparture parameters, a rectilinear mapping is extracted through gnomonic reprojection :
+and the following edited rectilinear image with its alpha channel grayscale image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear-edited.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear-mask.jpg?raw=true"height="256" width="256"> 
 </p>
 
 Any kind of angular parameters, in the defined ranges, can be used to extract rectilinear mapping.
