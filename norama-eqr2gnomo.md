@@ -7,6 +7,9 @@ The norama-eqr2gnomo software provides the possibility to extract rectlinear map
 The norama-eqr2gnomo can be used with the following parameters :
 
 	--equirectangular -e
+	
+	The path of the equirectangular image file. Default is [input.png]
+
 	--gnomonic -g
 	--width -w
 	--height -t
