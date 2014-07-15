@@ -73,7 +73,7 @@ One understand easely that the gnomonic projection parameters have to be same as
 
 ## Compilation
 
-The software binary can be build using its specific makefile by simply typing :
+The software binary can be build using its specific makefile by simply typing in its based directory :
 
 	make clean && make all
 
