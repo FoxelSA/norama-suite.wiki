@@ -6,11 +6,11 @@ The norama-eqr2gnomo software provides the possibility to extract rectlinear map
 
 The norama-eqr2gnomo expect the following parameters that have each a default value. Starting with the stream parameters :
 
-	--equirectangular -e
+	--input -e
 	
 	Path of the equirectangular image file. Default is [input.png].
 
-	--gnomonic -g
+	--output -g
 	
 	Path of the created rectilinear image file. Default is [output.png].
 
