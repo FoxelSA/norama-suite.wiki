@@ -4,6 +4,8 @@ This software suite offers tools for numerical panoramas manipulation. Mainly ba
 
 ## Presentation
 
+Each tools of norama-suite is designed to solve a specific problem. The different tools are presented through their own context.
+
 ## Dependencies and compilation
 
 The norama-suite require the GNU gcc compiler and make to build the binaries. Detailed dependencies can be found copyright file. The documentation is generate using doxygen through make.
