@@ -8,27 +8,27 @@ The norama-eqr2gnomo can be used with the following parameters :
 
 	--equirectangular -e
 	
-Path of the equirectangular image file. Default is [input.png].
+	Path of the equirectangular image file. Default is [input.png].
 &nbsp;
 	--gnomonic -g
 
-Path of the created rectilinear image file. Default is [output.png].
+	Path of the created rectilinear image file. Default is [output.png].
 &nbsp;
 	--width -w, --height -t
 
-Width and height, in pixels, of the rectilinear image. Default is [512,512].
+	Width and height, in pixels, of the rectilinear image. Default is [512,512].
 &nbsp;
 	--nadir-horizontal -u, --nadir-vertical -v
 
-Horizontal and vertical angles, in degrees, of the center of the rectilinear image. Considering the standard equirectangular angle definition, the horizontal origin correspond to the left edge of the mapping. Default is [0,0].
+	Horizontal and vertical angles, in degrees, of the center of the rectilinear image. Considering the standard equirectangular angle definition, the horizontal origin correspond to the left edge of the mapping. Default is [0,0].
 &nbsp;
 	--apperture-horizontal -a, --apperture-vertical -b
 
-Half horizontal and vertical appertures, in degrees, of the gnomonic projection. Default is [40,40].
+	Half horizontal and vertical appertures, in degrees, of the gnomonic projection. Default is [40,40].
 
 	--interpolation -i
 
-Interpolation method : bilinear, bicubic or bipentic. Default is [bicubic].
+	Interpolation method : bilinear, bicubic or bipentic. Default is [bicubic].
 
 ## Demonstration
 
