@@ -6,6 +6,10 @@ This software suite offers tools for numerical panoramas manipulation. Mainly ba
 
 Each tool of the norama-suite are presented here considering the problem they solve as their a documentation framework. A page is dedicated for each tool provided by the norama-suite.
 
+Projection tools :
+
+[norama-eqr2gnomo](norama-eqr2gnomo)
+
 ## Dependencies and compilation
 
 The norama-suite require the GNU gcc compiler and make to build the binaries. Detailed dependencies can be found copyright file. The documentation is generate using doxygen through make.
