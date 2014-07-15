@@ -1,10 +1,10 @@
 ## Overview
 
-This software suite offers tools for numerical panoramas manipulation. Mainly based on equirectangular mapping, the norama-suite tools are each designed to apply a specific task on panorama, in order to maintain a good modularity of the suite. A typical example is given by rectilinear mapping extraction using high order interpolation method to ensure panorama quality.
+This software suite offers tools for numerical panoramas manipulation. Mainly based on equirectangular mapping, the norama-suite tools are each designed to solve a specific task on panorama, in order to maintain a good modularity of the suite. A typical example is given by rectilinear mapping extraction using high order interpolation method to ensure panorama quality.
 
 ## Presentation
 
-Each tools of norama-suite is designed to solve a specific problem. The different tools are presented through their own context.
+Each tool of the norama-suite are presented here taking the problem they solve as a documentation framework.
 
 ## Dependencies and compilation
 
