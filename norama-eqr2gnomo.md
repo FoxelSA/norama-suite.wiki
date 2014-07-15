@@ -63,4 +63,8 @@ The software binary can be build using its specific makefile by simply typing :
 
 	make clean && make all
 
-The binary is placed in the local bin directory and is not copied in the norama-suite main bin directory.
+The binary is placed in the local bin directory and is not copied in the norama-suite main bin directory. To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
