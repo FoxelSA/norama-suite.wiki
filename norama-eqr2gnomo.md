@@ -4,6 +4,19 @@ The norama-eqr2gnomo software provides the possibility to extract rectlinear map
 
 ## Usage
 
+The norama-eqr2gnomo can be used with the following parameters :
+
+	--equirectangular -e
+	--gnomonic -g
+	--width -w
+	--height -t
+	--nadir-horizontal -u
+	--nadir-vertical -v
+	--apperture-horizontal -a
+	--apperture-vertical -b
+	--interpolation -i
+
+
 ## Demonstration
 
 The software results are illustrated using the following equirectangular mapping of a panorama taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
