@@ -19,7 +19,7 @@ The norama-gnomo2eqr expect the following parameters that have each a default va
 
 	--rectilinear -r
 	
-	Path of the created rectilinear input image file. Default is [input.png].
+	Path of the rectilinear input image file. Default is [input.png].
 
 	--output -o
 
