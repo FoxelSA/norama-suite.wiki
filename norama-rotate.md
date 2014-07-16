@@ -48,11 +48,11 @@ Two angles are used to bring the scene horizon back on the horizon of the equire
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-rotate/jungfrau-rotated.jpg?raw=true"height="256" width="512"> 
 </p>
 
-Rotation transform on panoramas can also be used in other context, where an arbitrary rotation is required.
+Rotation transform on panoramas can also be used in other contexts, where an arbitrary rotation is required.
 
 ## Compilation
 
-The software binary can be build using its specific makefile by simply typing in its based directory :
+The software binary can be build using its specific makefile by simply typing in its base directory :
 
 	make clean && make all
 
