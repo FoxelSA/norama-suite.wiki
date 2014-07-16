@@ -16,9 +16,9 @@ The norama-rotate expect the following parameters that have each a default value
 
 Rotation parameters : 
 
---angle-x -x
---angle-y -y
---angle-z -z
+	--angle-x -x, --angle-y -y, --angle-z -z
+
+	Angles, in degrees, that define the rotation matrix. Default is [0, 0, 0].
 
 Interpolation method parameter :
 
