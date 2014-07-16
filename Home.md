@@ -15,6 +15,8 @@ Transformation tools :
 
 [norama-rotate](norama-rotate)
 
+Each pages comes with a simple demonstration of the tools results.
+
 ## Dependencies and compilation
 
 The norama-suite require the GNU gcc compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/norama-suite/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
