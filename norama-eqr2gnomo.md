@@ -59,7 +59,7 @@ Any kind of angular parameters, in the defined ranges, can be used to extract re
 
 ## Compilation
 
-The software binary can be build using its specific makefile by simply typing in its based directory :
+The software binary can be build using its specific makefile by simply typing in its base directory :
 
 	make clean && make all
 
