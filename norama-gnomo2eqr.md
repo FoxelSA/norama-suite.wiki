@@ -51,20 +51,20 @@ The software execution speed depends mostly on the selected interpolation method
 Considering the following equirectangular mapping of a panorama taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) _(copyright (c) Didier Mouron under CC BY-SA license)_ : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_equirectangular.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/equirectangular.jpg?raw=true"height="256" width="512"> 
 </p>
 
 and the following edited rectilinear image with its alpha channel grayscale image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear-edited.jpg?raw=true"height="256" width="256"> 
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_rectilinear-mask.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/rectilinear-edited.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/rectilinear-mask.jpg?raw=true"height="256" width="256"> 
 </p>
 
 the following result is obtained using norama-gnomo2eqr : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/demo_equirectangular-corr.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/equirectangular-corr.jpg?raw=true"height="256" width="512"> 
 </p>
 
 One understand easely that the gnomonic projection parameters have to be same as the parameters used to extract the rectilinear image.
