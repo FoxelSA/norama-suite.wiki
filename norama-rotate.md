@@ -18,7 +18,7 @@ Rotation parameters :
 
 	--angle-x -x, --angle-y -y, --angle-z -z
 
-	Angles, in degrees, that define the rotation matrix. Default is [0, 0, 0].
+	Angles, in degrees, that define the rotation matrix. Default is [0,0,0].
 
 Interpolation method parameter :
 
