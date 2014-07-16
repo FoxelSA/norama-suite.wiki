@@ -42,7 +42,7 @@ The software results are illustrated using the following equirectangular mapping
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-rotate/jungfrau-raw.jpg?raw=true"height="256" width="512"> 
 </p>
 
-Two angles are used to bring the scene horizon back on the horizon of the equirectangular mapping. The resulting equirectangular mapping is provided by the following image : 
+Two angles are used to bring the scene horizon back on the horizon of the equirectangular mapping. The resulting equirectangular image is given below : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-rotate/jungfrau-rotated.jpg?raw=true"height="256" width="512"> 
