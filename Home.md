@@ -15,7 +15,7 @@ Transformation tools :
 
 [norama-rotate](norama-rotate)
 
-Each page comes with a simple demonstration of the tools results.
+Each page comes with a simple demonstration of the tool results.
 
 ## Dependencies and compilation
 
