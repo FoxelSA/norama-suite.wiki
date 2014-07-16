@@ -10,7 +10,7 @@ The x and y basis vectors are coplanar with the equirectangular horizon plane of
 
 ## Usage
 
-The norama-rotate expect the following parameters that have each a default value. Starting with the stream parameters : 
+The norama-rotate tool expect the following parameters that have each a default value. Starting with the stream parameters : 
 
 	--input -n
 
