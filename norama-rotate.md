@@ -4,8 +4,9 @@ The norama-rotate tool is used to apply a rotation transformation to the panoram
 
 The applied rotation transform brings the original panorama on the rotated one and is built in the following way : considering the three rotation matrix associated to the basic vector, the rotation transform is expressed as : 
 
-	R(x,y,z) = R_z(z) R_y( y ) R_x( x )
+	R(x,y,z) = R_z(z) R_y(y) R_x(x)
 
+The x and y basis vectors are coplanar with the equirectangular horizon plane and x is pointing toward the equirectangle mapping left edge, when the y one point at the first quarter of the mapping.
 
 ## Usage
 
