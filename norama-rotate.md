@@ -1,0 +1,57 @@
+## Overview
+
+The norama-rotate tool is used to apply a rotation transformation to the panoramic sphere represented by the equirectangular mapping. In some cases, the panoramic camera is not used horizontally. The consequence for panorama viewer is that natural horizon of the scene is different of the horizon of the viewer. This tool is able to counterbalance this effect through rotation transform.
+
+## Usage
+
+The norama-rotate expect the following parameters that have each a default value. Starting with the stream parameters : 
+
+	--input -n
+
+	Path of the equirectangular input image file. Default is [input.png].
+
+	--output -o
+
+	Path of the equirectangular output image file. Default is [output.png].
+
+Rotation parameters : 
+
+--angle-x -x
+--angle-y -y
+--angle-z -z
+
+Interpolation method parameter :
+
+	--interpolation -i
+	
+	Interpolation method : bilinear, bicubic or bipentic. Default is [bicubic].
+
+The software execution speed depends mostly on the size of the created image and the selected interpolation method.
+
+## Demonstration
+
+The software results are illustrated using the following equirectangular mapping of a panorama taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) at the summit of the Jungfrau in Switzerland : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-rotate/jungfrau-raw.jpg?raw=true"height="256" width="512"> 
+</p>
+
+Two angles are used to bring the scene horizon back on the horizon of the equirectangular mapping. The resulting equirectangular mapping is provided by the following image : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-rotate/jungfrau-rotated.jpg?raw=true"height="256" width="512"> 
+</p>
+
+Rotation transform on panoramas can also be used in other context, where an arbitrary rotation is required.
+
+## Compilation
+
+The software binary can be build using its specific makefile by simply typing in its based directory :
+
+	make clean && make all
+
+The binary is placed in the local bin directory and is not copied in the norama-suite main bin directory. To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
