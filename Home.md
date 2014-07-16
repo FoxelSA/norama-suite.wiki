@@ -11,6 +11,10 @@ Projection tools :
 [norama-eqr2gnomo](norama-eqr2gnomo) <br>
 [norama-gnomo2eqr](norama-gnomo2eqr)
 
+Panorama transformation : 
+
+[norama-rotate](norama-rotate)
+
 ## Dependencies and compilation
 
 The norama-suite require the GNU gcc compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/norama-suite/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
