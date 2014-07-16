@@ -1,6 +1,6 @@
 ## Overview
 
-The norama-gnomo2eqr software invert the transformation performed by norama-eqr2gnomo. It takes an entire equirectangular mapping and reproject the content of the rectilinear mapping back into the panorama. It provides a way of editing panorama without having to deal with the equirectangular mapping distortions.
+The norama-gnomo2eqr software invert the transformation performed by norama-eqr2gnomo. It takes an entire equirectangular mapping and reproject the content of the rectilinear mapping back into the panorama. It provides a way of editing panoramas without having to deal with the equirectangular mapping distortions.
 
 A grayscale image, containing the rectilinear alpha channel, is used to perform the inverted gnomonic projection. This mask has to be the same size as the rectilinear image.
 
