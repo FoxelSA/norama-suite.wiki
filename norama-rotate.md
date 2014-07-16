@@ -32,7 +32,7 @@ Interpolation method parameter :
 	
 	Interpolation method : bilinear, bicubic or bipentic. Default is [bicubic].
 
-The software execution speed depends mostly on the size of the created image and the selected interpolation method.
+The software execution speed depends mostly on the size of the equirectangular mapping and the selected interpolation method.
 
 ## Demonstration
 
