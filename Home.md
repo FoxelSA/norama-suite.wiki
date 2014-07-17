@@ -6,7 +6,7 @@ This software suite offers tools for numerical panoramas manipulation. Mainly ba
 
 Each tool of the norama-suite are presented here considering the problem they solve as their documentation framework. A page is dedicated for each tool provided by the norama-suite.
 
-Projection tools :
+Presentation : projection tools
 
 [norama-eqr2gnomo](norama-eqr2gnomo) <br>
 [norama-gnomo2eqr](norama-gnomo2eqr)
