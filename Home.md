@@ -11,7 +11,7 @@ Presentation : projection tools
 [norama-eqr2gnomo](norama-eqr2gnomo) <br>
 [norama-gnomo2eqr](norama-gnomo2eqr)
 
-Transformation tools : 
+Presentation : transformation tools
 
 [norama-rotate](norama-rotate)
 
