@@ -19,7 +19,7 @@ Presentation : transformation tools
 
 The norama-suite comes with the following dependencies : 
 
-* __OpenCV 2.4.6__ <[OpenCV](http://opencv.org/)>
+* __OpenCV 2.4.6__ <[opencv repository](https://github.com/Itseez/opencv/tree/2.4.6)>
 
 * __libgnomonic__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> - provided as sub-module
 
