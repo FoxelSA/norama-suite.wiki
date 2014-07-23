@@ -19,15 +19,11 @@ Presentation : transformation tools
 
 The norama-suite comes with the following dependencies : 
 
-*   __OpenCV 2.4.6__<br />
-    <[http://opencv.org/](http://opencv.org/)>
+* __OpenCV 2.4.6__ <[OpenCV](http://opencv.org/)>
 
-*   __libgnomonic__ - provided as sub-module <br />
-    <[https://github.com/FoxelSA/libgnomonic](https://github.com/FoxelSA/libgnomonic)>
+* __libgnomonic__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> - provided as sub-module
 
-*   __libinter__ - provided as sub-module of libgnomonic <br />
-    <[https://github.com/FoxelSA/libinter](https://github.com/FoxelSA/libinter)>
-
+*   __libinter__ <[libinter repository](https://github.com/FoxelSA/libinter)>- provided as sub-module
 
 The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). To generate the documentation, use the command : 
 
