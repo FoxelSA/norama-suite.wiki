@@ -15,11 +15,29 @@ Presentation : transformation tools
 
 [norama-rotate](norama-rotate)
 
-## Dependencies and compilation
+## Dependencies
 
-The norama-suite require the GNU gcc compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/norama-suite/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
+The norama-suite comes with the following dependencies : 
 
-To initialize library sub-modules, use the command : 
+*   __OpenCV 2.4.6__<br />
+    <[http://opencv.org/](http://opencv.org/)>
+
+*   __libgnomonic__ - provided as sub-module <br />
+    <[https://github.com/FoxelSA/libgnomonic](https://github.com/FoxelSA/libgnomonic)>
+
+*   __libinter__ - provided as sub-module of libgnomonic <br />
+    <[https://github.com/FoxelSA/libgnomonic](https://github.com/FoxelSA/libgnomonic)>
+
+
+The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
+
+## Compilation
+
+To update norama-suite sub-modules, use the command : 
 
 	git submodule update --init --recursive
 
@@ -27,8 +45,4 @@ To build the binaries using make, use the command :
 
 	make clean && make all
 
-To generate the documentation, use the command : 
-
-	make documentation
-
-When documentation is generated, the previous one is preliminary removed.
+which compile automatically recursively the sub-modules.
