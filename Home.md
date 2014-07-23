@@ -26,7 +26,7 @@ The norama-suite comes with the following dependencies :
     <[https://github.com/FoxelSA/libgnomonic](https://github.com/FoxelSA/libgnomonic)>
 
 *   __libinter__ - provided as sub-module of libgnomonic <br />
-    <[https://github.com/FoxelSA/libgnomonic](https://github.com/FoxelSA/libgnomonic)>
+    <[https://github.com/FoxelSA/libinter](https://github.com/FoxelSA/libinter)>
 
 
 The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). To generate the documentation, use the command : 
