@@ -21,13 +21,13 @@ The norama-suite comes with the following dependencies :
 
 * __OpenCV 2.4.6__ <[opencv repository](https://github.com/Itseez/opencv/tree/2.4.6)>
 
-* __libgnomonic__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> - provided as sub-module
+* __libgnomonic__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)> (provided as sub-module)
 
-* __libinter__ <[libinter repository](https://github.com/FoxelSA/libinter)>- provided as sub-module
+* __libinter__ <[libinter repository](https://github.com/FoxelSA/libinter)> (provided as sub-module)
 
 Documentation is build using doxygen : 
 
-* __doxygen__ <[doxygen](http://www.stack.nl/~dimitri/doxygen/)>
+* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
 
 ## Compilation
 
