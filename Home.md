@@ -19,6 +19,10 @@ Presentation : transformation tools
 
 The norama-suite require the GNU gcc compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/norama-suite/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
 
+To initialize library sub-modules, use the command : 
+
+	git submodule update --init --recursive
+
 To build the binaries using make, use the command : 
 
 	make clean && make all
