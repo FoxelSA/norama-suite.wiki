@@ -6,7 +6,7 @@ The applied rotation transform brings the original panorama on the rotated one u
 
 	R(x,y,z) = R_z(z) R_y(y) R_x(x)
 
-The x and y basis vectors are coplanar with the equirectangular horizon plane of the original mapping and x is pointing toward the equirectangle mapping left edge, when the y one point the last quarter of the mapping.
+The **x** and **y** basis vectors are coplanar with the equirectangular horizon plane of the original mapping and **x** is pointing toward the equirectangle mapping left edge, when the **y** one point the last quarter of the mapping.
 
 ## Usage
 
