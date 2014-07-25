@@ -64,6 +64,8 @@ the result of the gnomonic projection performed on the based of the tile itself 
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-tile2gnomo/gnomonic.jpg?raw=true"height="256" width="256"> 
 </p>
 
+As said befor, the process is specific to the Eyesis4Pi camera data processing and should not be considered as a general projection algorithm.
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
