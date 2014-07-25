@@ -46,7 +46,7 @@ The software execution speed depends mostly on images size and the selected inte
 
 ## Demonstration
 
-Considering the following equirectangular mapping of a panorama taken with an Eyesis4Pi camera at the summit of the Jungfraujoch in Switzerland : 
+Considering the following equirectangular mapping of a panorama taken with an Eyesis4Pi camera near the summit of the Jungfrau in Switzerland : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-tile2gnomo/panorama.jpg?raw=true"height="256" width="512"> 
