@@ -1,12 +1,12 @@
 ## Overview
 
-The norama-tile2gnomo software performs a gnomonic projection based on a tile of an entire equirectangular mapping. This software is specific to the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera and moreover on the data processing of the camera images.
+The _norama-tile2gnomo_ software performs a gnomonic projection based on a tile of an entire equirectangular mapping. This software is specific to the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera and moreover on the data processing of the camera images.
 
 Considering the Eyesis4Pi data processing, the raw images coming from the sensors are heavily treated in term of chromatic aberrations and lense distortions. As a result, equirectangular tiles are provided by the process. This algorithm is set to retrieve the original sensor image from the tile, keeping all the performed correction. 
 
 ## Usage
 
-The norama-tile2gnomo expect the following parameters that have each a default value. Starting with the stream parameters :
+The _norama-tile2gnomo_ software expect the following parameters that have each a default value. Starting with the stream parameters :
 
 	--equirectangular -e
 
