@@ -9,7 +9,8 @@ Each tool of the norama-suite are presented here considering the problem they so
 Presentation : projection tools
 
 [norama-eqr2gnomo](norama-eqr2gnomo) <br>
-[norama-gnomo2eqr](norama-gnomo2eqr)
+[norama-gnomo2eqr](norama-gnomo2eqr) <br>
+[norama-tile2gnomo](norama-tile2gnomo)
 
 Presentation : transformation tools
 
