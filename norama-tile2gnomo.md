@@ -58,7 +58,7 @@ and the following equirectangular tile extracted from the panorama :
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-tile2gnomo/tile.jpg?raw=true"height="256" width="256"> 
 </p>
 
-the result of the gnomonic projection performed on the based of the tile itself are given by : 
+the result of the gnomonic projection performed on the based of the tile itself is given by : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-tile2gnomo/gnomonic.jpg?raw=true"height="256" width="256"> 
