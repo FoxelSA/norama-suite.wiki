@@ -1,6 +1,6 @@
 ## Overview
 
-The norama-rotate tool is used to apply a rotation transformation to the panoramic sphere represented by the equirectangular mapping. In some cases, the panoramic camera is not used horizontally. The consequence for panoramas viewer is that the natural horizon of the scene is different of the horizon of the mapping, and so, of the viewer itself. This tool is able to counterbalance this effect through rotation transform.
+The _norama-rotate_ tool is used to apply a rotation transformation to the panoramic sphere represented by the equirectangular mapping. In some cases, the panoramic camera is not used horizontally. The consequence for panoramas viewer is that the natural horizon of the scene is different of the horizon of the mapping, and so, of the viewer itself. This tool is able to counterbalance this effect through rotation transform.
 
 The applied rotation transform brings the original panorama on the rotated one using the following expression : considering the three rotation matrices associated to the basic vectors, the rotation transform is given by : 
 
@@ -10,7 +10,7 @@ The **x** and **y** basis vectors are coplanar with the equirectangular horizon 
 
 ## Usage
 
-The norama-rotate tool expect the following parameters that have each a default value. Starting with the stream parameters : 
+The _norama-rotate_ tool expect the following parameters that have each a default value. Starting with the stream parameters : 
 
 	--input -n
 
