@@ -54,10 +54,15 @@ Considering the following equirectangular mapping of a panorama taken with the [
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/equirectangular.jpg?raw=true"height="256" width="512"> 
 </p>
 
-and the following edited rectilinear image with its alpha channel grayscale image : 
+the following edited rectilinear image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/rectilinear-edited.jpg?raw=true"height="256" width="256"> 
+</p>
+
+and its alpha channel stored in the following grayscale image : 
+
+<p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/rectilinear-mask.jpg?raw=true"height="256" width="256"> 
 </p>
 
