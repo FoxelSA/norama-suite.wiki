@@ -10,20 +10,20 @@ The norama-gnomo2eqr expect the following parameters that have each a default va
 
 	--equirectangular -e
 	
-	Path of the equirectangular input image file. Default is [eqr.png].
+	Path of the equirectangular input image file.
 
 	--mask -m
 
 	Path of the rectilinear grayscale input image containing the rectilinear alpha 
-	channel. Default is [mask.png].
+	channel.
 
 	--rectilinear -r
 	
-	Path of the rectilinear input image file. Default is [input.png].
+	Path of the rectilinear input image file.
 
 	--output -o
 
-	Path for the equirectangular output image file. Default is [output.png].
+	Path for the equirectangular output image file.
 
 Gnomonic projection parameters :
 
@@ -31,18 +31,17 @@ Gnomonic projection parameters :
 	
 	Horizontal and vertical angles, in degrees, of the center of the rectilinear 
 	image. Considering the standard equirectangular angle definition, the horizontal 
-	origin correspond to the left edge of the equirectangular mapping. Default is [0,0].
+	origin correspond to the left edge of the equirectangular mapping.
 
 	--apperture-horizontal -a, --apperture-vertical -b
 	
 	Half horizontal and vertical appertures, in degrees, of the gnomonic projection. 
-	Default is [45,45].
 
 Interpolation method parameter :
 
 	--interpolation -i
 	
-	Interpolation method : bilinear, bicubic or bipentic. Default is [bicubic].
+	Interpolation method : bilinear, bicubic or bipentic.
 
 The software execution speed depends mostly on the selected interpolation method.
 
