@@ -46,6 +46,24 @@ The software execution speed depends mostly on images size and the selected inte
 
 ## Demonstration
 
+Considering the following equirectangular mapping of a panorama taken with an Eyesis4Pi camera at the summit of the Jungfraujoch in Switzerland : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-tile2gnomo/panorama.jpg?raw=true"height="256" width="512"> 
+</p>
+
+and the following equirectangular tile extracted from the panorama : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-tile2gnomo/tile.jpg?raw=true"height="256" width="512"> 
+</p>
+
+the result of the gnomonic projection performed on the based of the tile itself are given by : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-tile2gnomo/gnomonic.jpg?raw=true"height="256" width="512"> 
+</p>
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
