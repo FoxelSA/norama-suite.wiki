@@ -43,7 +43,7 @@ Interpolation method parameter :
 	
 	Interpolation method : bilinear, bicubic or bipentic.
 
-The software execution speed depends mostly on the selected interpolation method.
+The software execution speed depends mostly on the size of the images and the selected interpolation method.
 
 ## Demonstration
 
