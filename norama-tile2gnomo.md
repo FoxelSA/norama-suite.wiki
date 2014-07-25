@@ -26,7 +26,8 @@ Projection parameters :
 
 	--eqr-position-x -x, --eqr-position-y -y
 
-	Position, in pixels, of the top-left corner of the equirectangular tile in the entire mapping.
+	Position, in pixels, of the top-left corner of the equirectangular tile in the 
+	entire mapping.
 
 	--eqr-center-x -c, --eqr-center-y -d
 
