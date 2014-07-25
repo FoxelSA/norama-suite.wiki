@@ -1,10 +1,10 @@
 ## Overview
 
-The norama-eqr2gnomo software provides the possibility to extract rectlinear mappings from equirectangular mapped panorama image. The software takes the full equirectangular image and create a image file that contains the desired rectlinear mapping.
+The _norama-eqr2gnomo_ software provides the possibility to extract rectlinear mappings from equirectangular mapped panorama image. The software takes the full equirectangular image and create a image file that contains the desired rectlinear mapping.
 
 ## Usage
 
-The norama-eqr2gnomo expect the following parameters that have each a default value. Starting with the stream parameters :
+The _norama-eqr2gnomo_ expect the following parameters that have each a default value. Starting with the stream parameters :
 
 	--equirectangular -e
 	
