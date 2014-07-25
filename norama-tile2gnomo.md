@@ -1,0 +1,56 @@
+## Overview
+
+The norama-tile2gnomo software 
+
+## Usage
+
+The norama-tile2gnomo expect the following parameters that have each a default value. Starting with the stream parameters :
+
+	--equirectangular -e
+
+	Path to the input equirectangular tile image.
+
+	--rectilinear -r
+
+	Path to the output rectilinear image.
+
+Projection parameters : 
+
+	--width -w, --height -t
+
+	Size, in pixels, of the desired rectilinear image.
+
+	--full-width -f, --full-height -g
+
+	Size, in pixels, of the entire equirectangular mapping.
+
+	--eqr-position-x -x, --eqr-position-y -y
+
+	Position, in pixels, of the top-left corner of the equirectangular tile in the entire mapping.
+
+	--eqr-center-x -c, --eqr-center-y -d
+
+	Position, in pixels, of the center of the gnomonic projection in the tile coordinates
+	system. Floating point value can be given.
+
+Interpolation method parameter :
+
+	--interpolation -i
+	
+	Interpolation method : bilinear, bicubic or bipentic.
+
+The software execution speed depends mostly on the selected interpolation method.
+
+## Demonstration
+
+## Compilation
+
+The software binary can be build using its specific makefile by simply typing in its base directory :
+
+	make clean && make all
+
+The binary is placed in the local bin directory and is not copied in the norama-suite main bin directory. To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
