@@ -14,23 +14,23 @@ The norama-rotate tool expect the following parameters that have each a default 
 
 	--input -n
 
-	Path of the equirectangular input image file. Default is [input.png].
+	Path of the equirectangular input image file.
 
 	--output -o
 
-	Path of the equirectangular output image file. Default is [output.png].
+	Path of the equirectangular output image file.
 
 Rotation parameters : 
 
 	--angle-x -x, --angle-y -y, --angle-z -z
 
-	Angles, in degrees, that define the rotation matrix. Default is [0,0,0].
+	Angles, in degrees, that define the rotation matrix.
 
 Interpolation method parameter :
 
 	--interpolation -i
 	
-	Interpolation method : bilinear, bicubic or bipentic. Default is [bicubic].
+	Interpolation method : bilinear, bicubic or bipentic.
 
 The software execution speed depends mostly on the size of the equirectangular mapping and the selected interpolation method.
 
