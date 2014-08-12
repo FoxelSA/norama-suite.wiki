@@ -7,3 +7,8 @@ This page gives access to development history. It gives the added features accor
 Addition : 
 
 **Beta 0.1 - Released 0.1 (v0.1)**
+
+Addition : [norama-eqr2gnomo](norama-eqr2gnomo)
+Addition : [norama-gnomo2eqr](norama-gnomo2eqr)
+Addition : [norama-tile2gnomo](norama-tile2gnomo)
+Addition : [norama-rotate](norama-rotate)
