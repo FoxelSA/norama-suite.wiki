@@ -12,8 +12,8 @@
  * [norama-rotate](norama-rotate)
 
 
-&nbsp; Development : 
+&nbsp; Development : logs
 
- * [Development page](Development)
+ * [Development logs](Development)
 
 <br>
