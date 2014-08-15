@@ -28,13 +28,13 @@ Projection parameters :
 
 	--eqr-position-x -x, --eqr-position-y -y
 
-	Position, in pixels, of the top-left corner of the equirectangular tile in the 
-	entire mapping.
+	Position, in pixels, of the top-left corner of the equirectangular 
+	tile in the entire mapping.
 
 	--eqr-center-x -c, --eqr-center-y -d
 
-	Position, in pixels, of the center of the gnomonic projection in the tile coordinates
-	system. Floating point value can be given.
+	Position, in pixels, of the center of the gnomonic projection in the
+	tile coordinates system. Floating point value can be given.
 
 Interpolation method parameter :
 
