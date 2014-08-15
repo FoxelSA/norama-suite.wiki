@@ -36,7 +36,8 @@ Gnomonic projection parameters :
 
 	--apperture-horizontal -a, --apperture-vertical -b
 	
-	Half horizontal and vertical appertures, in degrees, of the gnomonic projection. 
+	Half horizontal and vertical appertures, in degrees, of the gnomonic
+	projection. 
 
 Interpolation method parameter :
 
