@@ -24,13 +24,15 @@ Gnomonic projection parameters :
 
 	--nadir-horizontal -u, --nadir-vertical -v
 	
-	Horizontal and vertical angles, in degrees, of the center of the rectilinear 
-	image. Considering the standard equirectangular angle definition, the horizontal 
-	origin correspond to the left edge of the equirectangular mapping.
+	Horizontal and vertical angles, in degrees, of the center of the
+	rectilinear image. Considering the standard equirectangular angle
+	definition, the horizontal origin correspond to the left edge of 
+	the equirectangular mapping.
 
 	--apperture-horizontal -a, --apperture-vertical -b
 	
-	Half horizontal and vertical appertures, in degrees, of the gnomonic projection. 
+	Half horizontal and vertical appertures, in degrees, of the gnomonic 
+	projection. 
 
 Interpolation method parameter :
 
