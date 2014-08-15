@@ -55,7 +55,7 @@ Considering the following equirectangular mapping of a panorama taken with an [E
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/equirectangular.jpg?raw=true"height="256" width="512"> 
 </p>
 
-the following edited rectilinear image : 
+and the following edited rectilinear image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/rectilinear-edited.jpg?raw=true"height="256" width="256"> 
