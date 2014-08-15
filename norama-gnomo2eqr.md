@@ -14,8 +14,8 @@ The _norama-gnomo2eqr_ expect the following parameters that have each a default 
 
 	--mask -m
 
-	Path of the rectilinear grayscale input image containing the rectilinear alpha 
-	channel.
+	Path of the rectilinear grayscale input image containing the rectilinear 
+	alpha channel.
 
 	--rectilinear -r
 	
@@ -29,9 +29,10 @@ Gnomonic projection parameters :
 
 	--nadir-horizontal -u, --nadir-vertical -v
 	
-	Horizontal and vertical angles, in degrees, of the center of the rectilinear 
-	image. Considering the standard equirectangular angle definition, the horizontal 
-	origin correspond to the left edge of the equirectangular mapping.
+	Horizontal and vertical angles, in degrees, of the center of the
+	rectilinear image. Considering the standard equirectangular angle
+	definition, the horizontal origin correspond to the left edge of
+	the equirectangular mapping.
 
 	--apperture-horizontal -a, --apperture-vertical -b
 	
