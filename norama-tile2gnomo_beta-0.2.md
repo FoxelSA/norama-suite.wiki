@@ -42,6 +42,12 @@ Interpolation method parameter :
 	
 	Interpolation method : bilinear, bicubic, bipentic or beheptic.
 
+Help parameter : 
+
+	--help -h
+
+	Display minimal usage summary.
+
 The software execution speed depends mostly on images size and the selected interpolation method.
 
 ## Demonstration
