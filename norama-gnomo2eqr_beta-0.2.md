@@ -68,12 +68,6 @@ the following edited rectilinear image (left) and its alpha channel (right) stor
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/rectilinear-mask.jpg?raw=true"height="256" width="256"> 
 </p>
 
-and its alpha channel stored in the following grayscale image : 
-
-<p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-gnomo2eqr/rectilinear-mask.jpg?raw=true"height="256" width="256"> 
-</p>
-
 the following result is obtained using norama-gnomo2eqr : 
 
 <p align="center">
