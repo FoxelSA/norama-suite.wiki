@@ -14,8 +14,8 @@ The _norama-gnomo2eqr_ expect the following parameters that have each a default 
 
 	--mask -m
 
-	Path of the rectilinear grayscale input image containing the rectilinear 
-	alpha channel.
+	Path of the rectilinear grayscale input image containing the
+	rectilinear alpha channel.
 
 	--rectilinear -r
 	
