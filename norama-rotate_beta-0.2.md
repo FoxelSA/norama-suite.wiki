@@ -32,6 +32,12 @@ Interpolation method parameter :
 	
 	Interpolation method : bilinear, bicubic, bipentic or biheptic.
 
+Help parameter : 
+
+	--help -h
+
+	Display minimal usage summary.
+
 The software execution speed depends mostly on the size of the equirectangular mapping and the selected interpolation method.
 
 ## Demonstration
