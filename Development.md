@@ -4,8 +4,6 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2 - Current (master)**
 
-Addition : [Biheptic interpolation managment](Beta_02_Changelog_1)
-
 Addition : [norama-eqr2gnomo - Biheptic interpolation](norama-eqr2gnomo_beta 0.2) <br>
 Addition : [norama-gnomo2eqr - Biheptic interpolation](norama-gnomo2eqr_beta 0.2) <br>
 Addition : [norama-tile2gnomo - Biheptic interpolation](norama-tile2gnomo_beta 0.2) <br>
