@@ -58,20 +58,20 @@ The software execution speed depends mostly on the size of the images and the se
 Considering the following equirectangular mapping of a panorama taken with an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_1/norama-gnomo2eqr/equirectangular.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-gnomo2eqr/equirectangular.jpg?raw=true"height="256" width="512"> 
 </p>
 
 the following edited rectilinear image (left) and its alpha channel (right) stored in a grayscale image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_1/norama-gnomo2eqr/rectilinear-edited.jpg?raw=true"height="256" width="256">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_1/norama-gnomo2eqr/rectilinear-mask.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-gnomo2eqr/rectilinear-edited.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-gnomo2eqr/rectilinear-mask.jpg?raw=true"height="256" width="256"> 
 </p>
 
 the following result is obtained using norama-gnomo2eqr : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_1/norama-gnomo2eqr/equirectangular-corr.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-gnomo2eqr/equirectangular-corr.jpg?raw=true"height="256" width="512"> 
 </p>
 
 One understand easely that the gnomonic projection parameters have to be same as the parameters used to extract the rectilinear image.
