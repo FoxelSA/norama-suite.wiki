@@ -45,13 +45,13 @@ The software execution speed depends mostly on the size of the equirectangular m
 The software results are illustrated using the following equirectangular mapping of a panorama taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) near the summit of the Jungfrau in Switzerland : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-rotate/jungfrau-raw.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_1/norama-rotate/jungfrau-raw.jpg?raw=true"height="256" width="512"> 
 </p>
 
 Two angles are used to bring the scene horizon back on the horizon of the equirectangular mapping. The resulting equirectangular image is given below : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-rotate/jungfrau-rotated.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_1/norama-rotate/jungfrau-rotated.jpg?raw=true"height="256" width="512"> 
 </p>
 
 Rotation transform on panoramas can also be used in other contexts, where an arbitrary rotation is required.
