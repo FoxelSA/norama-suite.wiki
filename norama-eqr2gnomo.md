@@ -47,13 +47,13 @@ The software execution speed depends mostly on the size of the created image and
 The software results are illustrated using the following equirectangular mapping of a panorama taken with an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-eqr2gnomo/equirectangular.jpg?raw=true"height="256" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_1/norama-eqr2gnomo/equirectangular.jpg?raw=true"height="256" width="512"> 
 </p>
 
 Considering specific angular and apparture parameters, a rectilinear mapping is extracted through gnomonic reprojection :
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/img/norama-eqr2gnomo/rectilinear.jpg?raw=true"height="256" width="256"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_1/norama-eqr2gnomo/rectilinear.jpg?raw=true"height="256" width="256"> 
 </p>
 
 Any kind of angular parameters, in the defined ranges, can be used to extract rectilinear mapping.
