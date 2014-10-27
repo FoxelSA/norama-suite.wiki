@@ -1,4 +1,4 @@
-## Overview - norama-suite 0.1 (v0.1)
+## Overview - norama-suite beta 0.2 (master)
 
 This software suite offers tools for numerical panoramas manipulation. Mainly based on equirectangular mappings, the norama-suite tools are each designed to solve a single task on panoramas, in order to maintain a good modularity of the suite. A typical example is given by rectilinear mappings extraction from a entire equirectangular mapped image.
 
