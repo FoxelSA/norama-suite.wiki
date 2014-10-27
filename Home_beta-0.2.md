@@ -45,6 +45,11 @@ To build the binaries using make, use the command :
 
     $ make clean && make all
 
+To install or uninstall the binaries on the local computer, use the command : 
+
+    # make install
+    # make uninstall
+
 To generate the documentation, use the command : 
 
     $ make documentation
