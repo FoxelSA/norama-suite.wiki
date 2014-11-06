@@ -79,10 +79,10 @@ One understand easely that the gnomonic projection parameters have to be same as
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
 
-	make clean && make all
+	$ make clean && make
 
 The binary is placed in the local bin directory and is not copied in the norama-suite main bin directory. To generate the documentation, use the command : 
 
-	make documentation
+	$ make documentation
 
 When documentation is generated, the previous one is preliminary removed.
