@@ -4,16 +4,16 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-Document : [Home page of release 0.2 (v0.2)](Home_beta 0.2) <br>
-Addition : [norama-eqr2gnomo](norama-eqr2gnomo_beta 0.2) - Biheptic interpolation addition<br>
-Addition : [norama-gnomo2eqr](norama-gnomo2eqr_beta 0.2) - Biheptic interpolation addition<br>
-Addition : [norama-tile2gnomo](norama-tile2gnomo_beta 0.2) - Biheptic interpolation addition<br>
-Addition : [norama-rotate](norama-rotate_beta 0.2) - Biheptic interpolation addition<br>
+* [Home page of release 0.2 (v0.2)](Home_beta 0.2)
+* [norama-eqr2gnomo](norama-eqr2gnomo_beta 0.2)
+* [norama-gnomo2eqr](norama-gnomo2eqr_beta 0.2)
+* [norama-tile2gnomo](norama-tile2gnomo_beta 0.2)
+* [norama-rotate](norama-rotate_beta 0.2)
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
-Document : [Home page of release 0.1 (v0.1)](Home) <br>
-Addition : norama-eqr2gnomo <br>
-Addition : norama-gnomo2eqr <br>
-Addition : norama-tile2gnomo <br>
-Addition : norama-rotate
+* [Home page of release 0.1 (v0.1)](Home)
+* [norama-eqr2gnomo](norama-eqr2gnomo)
+* [norama-gnomo2eqr](norama-gnomo2eqr)
+* [norama-tile2gnomo](norama-tile2gnomo)
+* [norama-rotate](norama-rotate)
