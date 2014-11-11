@@ -4,13 +4,7 @@ This software suite offers tools for numerical panoramas manipulation. Mainly ba
 
 ## Presentation
 
-Each tool of the norama-suite are presented here considering the problem they solve as their documentation framework. A page is dedicated for each tool provided by the norama-suite.
-
-Presentation : projection tools
-
-Presentation : transformation tools
-
-* [norama-rotate](norama-rotate_beta 0.2)
+Each tool of the _norama-suite_ are presented here considering the problem they solve as their documentation framework. A page is dedicated for each tool provided by the _norama-suite_.
 
 ## Development
 
