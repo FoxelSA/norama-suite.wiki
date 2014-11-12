@@ -18,9 +18,9 @@ The norama-suite comes with the following dependencies :
 
 and the following provided sub-modules : 
 
-* __libgnomonic 0.2 (v0.2)__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.1)>
+* __libgnomonic 0.2.1 (v0.2.1)__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.2.1)>
 
-* __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)>
+* __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
 
 Documentation is build using doxygen.
 
