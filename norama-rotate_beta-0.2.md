@@ -10,9 +10,9 @@ The mapped sphere is virtually left unchanged and the rotated mapping is interpr
 
 ## Usage
 
-The _norama-rotate_ tool expect the following parameters that have each a default value. Starting with the stream parameters : 
+The _norama-rotate_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
-	--input -n
+	--input -i
 
 	Path of the equirectangular input image file.
 
@@ -20,19 +20,19 @@ The _norama-rotate_ tool expect the following parameters that have each a defaul
 
 	Path of the equirectangular output image file.
 
-Rotation parameters : 
+Rotation arguments and parameters : 
 
-	--angle-x -x, --angle-y -y, --angle-z -z
+	--azimuth -a, --elevation -e, --roll -r
 
 	Angles, in degrees, that define the rotation matrix.
 
-Interpolation method parameter :
+Interpolation method arguments and parameters :
 
-	--interpolation -i
+	--interpolation -n
 	
-	Interpolation method : bilinear, bicubic, bipentic or biheptic.
+	Interpolation method : bilinearf, bicubicf, bipenticf or bihepticf.
 
-Help parameter : 
+Help switch : 
 
 	--help -h
 
