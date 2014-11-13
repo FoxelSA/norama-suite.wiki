@@ -4,7 +4,7 @@ The _norama-rotate_ tool is used to apply a rotation transform to the panoramic 
 
 The rotation is performed according to _libgnomonic_ frame. The three angles rotation matrix is computed in the following way : 
 
-	R(azimuth,elevation,roll) = R_y(elevation) R_z(azimuth) R_x(roll)
+    R(azimuth,elevation,roll) = R_y(elevation) R_z(azimuth) R_x(roll)
 
 The mapped sphere is virtually left unchanged and the rotated mapping is interpreted as the equirectangular output image.
 
