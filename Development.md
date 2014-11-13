@@ -6,6 +6,7 @@ This page gives access to development history. It gives the added features docum
 
 * [Home page of release 0.2 (v0.2)](Home_beta 0.2)
 * [norama-rotate](norama-rotate_beta 0.2)
+* [norama-view](norama-view_beta 0.2)
 
 _(Removal stack)_
 
