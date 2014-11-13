@@ -1,12 +1,12 @@
 ## Overview - Beta 0.2
 
-The _norama-rotate_ tool is used to apply a rotation transformation to the panoramic sphere represented by the equirectangular mapping. In some cases, the panoramic camera is not used horizontally. The consequence for panoramas viewer is that the natural horizon of the scene is different of the horizon of the mapping, and so, of the viewer itself. This tool is able to counterbalance this effect through rotation transform.
+The _norama-rotate_ tool is used to apply a rotation transform to the panoramic sphere represented by the equirectangular mapping. This operation is typically used to align the mapping to a specific frame such as local earth frame.
 
-The applied rotation transform brings the original panorama on the rotated one using the following expression : considering the three rotation matrices associated to the basic vectors, the rotation transform is given by : 
+The rotation is performed according to _libgnomonic_ frame. The three angles rotation matrix is computed in the following way : 
 
-	R(x,y,z) = R_z(z) R_y(y) R_x(x)
+	R(azimuth,elevation,roll) = R_y(elevation) R_z(azimuth) R_x(roll)
 
-The **x** and **y** basis vectors are coplanar with the equirectangular horizon plane of the original mapping and **x** is pointing toward the equirectangle mapping left edge, when the **y** one point the last quarter of the mapping.
+The mapped sphere is virtually left unchanged and the rotated mapping is interpreted as the equirectangular output image.
 
 ## Usage
 
