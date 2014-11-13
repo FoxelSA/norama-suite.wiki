@@ -28,6 +28,7 @@ Considering the following equirectangular mapping [_(copyright (c) Didier Mouron
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-view/equirectangular.jpg?raw=true" width="512"> 
 </p>
 
+the viewer allows to navigates through mouse as if the mapping where projected on a sphere surrounding the point of view as illustrated on the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-view/viewer-capture.jpg?raw=true" width="512"> 
