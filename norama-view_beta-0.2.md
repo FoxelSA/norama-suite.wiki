@@ -7,7 +7,17 @@ The _norama-view_ software is designed to offer an interface for reprojected equ
 The _norama-view_ software expects the following arguments and parameters : 
 
     --input, -i
+
+    Path to the equirectangular mapping image to display.
+
     --threads, -t
+
+    This parameter is used to override the default thread count for
+    performence improvement.
+
     --scale, -s
+
+    This parameter allows to decrease, or increase, the size of the
+    display buffer. This can be used to decrease the computation.
 
 ## Demonstration
