@@ -21,3 +21,7 @@ The _norama-view_ software expects the following arguments and parameters :
     display buffer. This can be used to decrease the computation.
 
 ## Demonstration
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-view/viewer-capture.jpg?raw=true "height="256" width="512"> 
+</p>
