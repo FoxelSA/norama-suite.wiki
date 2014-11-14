@@ -29,6 +29,12 @@ Finally, the following optimization arguments and parameters can be considered :
     Those parameters allow to manually specify the screen resolution that
     that induce the size of the display buffer.
 
+Help switch : 
+
+	--help -h
+
+	Display minimal usage summary.
+
 The screen resolution can be manually set because _norama-view_ does not manage multi-screen plateforms.
 
 ## Demonstration
