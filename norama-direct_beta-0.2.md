@@ -34,9 +34,9 @@ The _norama-direct_ software expects the following switches, arguments and param
 
     --force-rgb -F
 
-    This switch force the input image to be interpreted in three
-    chromatic layers. It means that even transparency channel is
-    provided with the input image, it will not be used.
+    This switch force the input image to be interpreted as three
+    chromatic layers image. It means that even transparency channel
+    is provided with the input image, it will not be used.
 
     --clear -C
 
