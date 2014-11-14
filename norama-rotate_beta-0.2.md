@@ -12,31 +12,31 @@ The mapped sphere is virtually left unchanged and the rotated mapping is interpr
 
 The _norama-rotate_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
-	--input -i
+    --input -i
 
-	Path of the equirectangular input image file.
+    Path of the equirectangular input image file.
 
-	--output -o
+    --output -o
 
-	Path of the equirectangular output image file.
+    Path of the equirectangular output image file.
 
 Rotation arguments and parameters : 
 
-	--azimuth -a, --elevation -e, --roll -r
+    --azimuth -a, --elevation -e, --roll -r
 
-	Angles, in degrees, that define the rotation matrix.
+    Angles, in degrees, that define the rotation matrix.
 
 Interpolation method arguments and parameters :
 
-	--interpolation -n
+    --interpolation -n
 	
-	Interpolation method : bilinearf, bicubicf, bipenticf or bihepticf.
+    Interpolation method : bilinearf, bicubicf, bipenticf or bihepticf.
 
 Finally, the help switch is : 
 
-	--help -h
+    --help -h
 
-	Display minimal usage summary.
+    Display minimal usage summary.
 
 The software execution speed depends mostly on the size of the equirectangular mapping and the selected interpolation method.
 
