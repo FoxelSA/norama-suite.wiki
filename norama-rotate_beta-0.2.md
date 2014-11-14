@@ -32,7 +32,7 @@ Interpolation method arguments and parameters :
 	
 	Interpolation method : bilinearf, bicubicf, bipenticf or bihepticf.
 
-Help switch : 
+Finally, the help switch is : 
 
 	--help -h
 
