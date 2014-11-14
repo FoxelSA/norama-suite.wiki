@@ -83,6 +83,31 @@ The stream arguments and parameters are :
 
 Considering the projection configuration arguments and parameters : 
 
+    --apperture -u
+
+    Apperture angle, in degrees, of the projection. This parameter is
+    only considered by the apperture-specific algorithm.
+
+    --sight-x -x, --sight-y -y
+
+    Position on rectilinear tile, in floating pixels, of the center of the
+    gnomonic projection.
+
+    --azimuth -a, --heading -d, --elevation -e, --roll -r
+
+    Angular positions, in degrees, of the gnomonic projection center. The 
+    heading angle has to be considered as an azimuth angle correction and
+    this correction is only considered by the Elphel-specific projection.
+
+    --focal -f
+
+    Focal length of the recilinear image, view as a virtual camera sensor,
+    given in millimeters.
+
+    --pixel -p
+
+    Pixel size of the rectilinear image, view as a virtual camera sensor,
+    given in millimeter and assumed to be identical in both direction.
 
 The interpolation method arguments and parameters are :
 
@@ -94,6 +119,13 @@ The interpolation method arguments and parameters are :
         bilinearf | bicubicf | bipenticf | bihepticf
 
     given in growing complexity order.
+
+The parallelization arguments and parameters are : 
+
+    --threads -t
+
+    This parameter is used to override the default thread count for
+    performence improvement.
 
 Finally, the help switch is : 
 
