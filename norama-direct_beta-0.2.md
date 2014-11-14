@@ -28,8 +28,8 @@ The _norama-direct_ software expects the following switches, arguments and param
 
     --complete -P
 
-    This switch indicates that the libgnomonic apperture-specific projection
-    has to be used. It follows that an entire equirectangular mappign is
-     waited as input.
+    This switch indicates that the libgnomonic apperture-specific
+    projection has to be used. It follows that an entire equirectangular
+    mappign is waited as input.
 
 ## Demonstration
