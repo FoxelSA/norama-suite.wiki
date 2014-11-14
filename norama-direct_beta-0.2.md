@@ -6,4 +6,30 @@ According to parameters and swicthes, the software can extract rectilinear from 
 
 ## Usage
 
+The _norama-direct_ software expects the following switches, arguments and parameters. Starting with the execution switches : 
+
+    --generic -N
+
+    This swicth indicates that the libgnomonic projection projection
+    has to be used. It follows that an equirectangular tile is waited
+    as input.
+
+    --elphel -E
+
+    This switch indicates that the libgnomonic Elphel-specific projection
+    has to be used. It follows that an equirectangular tile is waited
+    as input.
+
+    --center -T
+
+    This switch indicates that the libgnomonic center-specific projection
+    has to be used. It follows that an equirectangular tile is waited
+    as input.
+
+    --complete -P
+
+    This switch indicates that the libgnomonic apperture-specific projection
+    has to be used. It follows that an entire equirectangular mappign is
+     waited as input.
+
 ## Demonstration
