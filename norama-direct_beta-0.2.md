@@ -50,8 +50,8 @@ The _norama-direct_ software expects the following switches, arguments and param
 
 Finally, the help switch is : 
 
-	--help -h
+    --help -h
 
-	Display minimal usage summary.
+    Display minimal usage summary.
 
 ## Demonstration
