@@ -32,6 +32,13 @@ Interpolation method arguments and parameters :
 	
     Interpolation method : bilinearf, bicubicf, bipenticf or bihepticf.
 
+The parallelization arguments and parameters are : 
+
+    --threads -t
+
+    This parameter is used to override the default thread count for
+    performence improvement.
+
 Finally, the help switch is : 
 
     --help -h
