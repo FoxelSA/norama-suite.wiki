@@ -48,4 +48,10 @@ The _norama-direct_ software expects the following switches, arguments and param
 
     parameters.
 
+Finally, the help switch is : 
+
+	--help -h
+
+	Display minimal usage summary.
+
 ## Demonstration
