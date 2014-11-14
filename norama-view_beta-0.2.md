@@ -6,23 +6,30 @@ The _norama-view_ software is designed to offer an interface for reprojected equ
 
 The _norama-view_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
-    --input, -i
+    --input -i
 
     Path to the equirectangular mapping image to display.
 
 Parallelization arguments and parameters : 
 
-    --threads, -t
+    --threads -t
 
     This parameter is used to override the default thread count for
     performence improvement.
 
 Finally, the following optimization arguments and parameters can be considered : 
 
-    --scale, -s
+    --scale -s
 
     This parameter allows to decrease, or increase, the size of the
     display buffer. This can be used to decrease the computation.
+
+    --width -x, --height -y
+
+    Those parameters allow to manually specify the screen resolution that
+    that induce the size of the display buffer.
+
+The screen resolution can be manually set because _norama-view_ does not manage multi-screen plateforms.
 
 ## Demonstration
 
