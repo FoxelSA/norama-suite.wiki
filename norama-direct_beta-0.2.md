@@ -60,9 +60,40 @@ The stream arguments and parameters are :
 
     --seed -s
 
-    Path of the rectilinear image to use as seed of the output
-    rectilinear image. This allows to initialize the rectilinear
-    image in case the input image provides an alpha channel.
+    Path of the rectilinear image to use as seed of the output rectilinear 
+    image. This allows to initialize the rectilinear image in case the
+    input image provides an alpha channel.
+
+    --rect-width -k, --rect-height -l
+
+    Size, in pixel, of the output rectilinear image to create. If a seed is
+    specified, those parameters are ignored.
+
+    --map-width -W, --map-height -H
+
+    When an equirectangular tile is considered as input, the size, in pixels,
+    of the entire mapping from which it come from, has to be given through
+    those parameters.
+
+    --tile-x -X, --tile-y -Y
+
+    When an equirectangular tile is considered as input, the position, in
+    pixels, of the top-left corner of the tile in the entire mapping has to
+    be given through those parameters.
+
+Considering the projection configuration arguments and parameters : 
+
+
+The interpolation method arguments and parameters are :
+
+    --interpolation -n
+
+    Interpolation method to use for output image computation. The possible
+    methods are : 
+
+        bilinearf | bicubicf | bipenticf | bihepticf
+
+    given in growing complexity order.
 
 Finally, the help switch is : 
 
