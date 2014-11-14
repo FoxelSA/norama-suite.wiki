@@ -44,7 +44,7 @@ The _norama-direct_ software expects the following switches, arguments and param
     befor projection. If a seed image is provided, it is then erased.
     The clear color is set using : 
 
-      --red, --green, --blue
+        --red, --green, --blue
 
     parameters.
 
