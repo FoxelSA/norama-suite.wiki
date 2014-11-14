@@ -32,4 +32,20 @@ The _norama-direct_ software expects the following switches, arguments and param
     projection has to be used. It follows that an entire equirectangular
     mappign is waited as input.
 
+    --force-rgb -F
+
+    This switch force the input image to be interpreted in three
+    chromatic layers. It means that even transparency channel is
+    provided with the input image, it will not be used.
+
+    --clear -C
+
+    This switch indicates that the output buffer has to be initialized
+    befor projection. If a seed image is provided, it is then erased.
+    The clear color is set using : 
+
+      --red, --green, --blue
+
+    parameters.
+
 ## Demonstration
