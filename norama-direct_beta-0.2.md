@@ -48,6 +48,22 @@ The _norama-direct_ software expects the following switches, arguments and param
 
     parameters.
 
+The stream arguments and parameters are : 
+
+    --input -i
+
+    Path of the input equirectangular image, tile or entire mapping.
+
+    --output -o
+
+    Path of the output rectilinear image.
+
+    --seed -s
+
+    Path of the rectilinear image to use as seed of the output
+    rectilinear image. This allows to initialize the rectilinear
+    image in case the input image provides an alpha channel.
+
 Finally, the help switch is : 
 
     --help -h
