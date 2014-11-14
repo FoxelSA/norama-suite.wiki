@@ -17,7 +17,7 @@ Parallelization arguments and parameters :
     This parameter is used to override the default thread count for
     performence improvement.
 
-Finally, the following optimization arguments and parameters can be considered : 
+The following optimization arguments and parameters can be considered : 
 
     --scale -s
 
@@ -29,11 +29,11 @@ Finally, the following optimization arguments and parameters can be considered :
     Those parameters allow to manually specify the screen resolution that
     that induce the size of the display buffer.
 
-Help switch : 
+Finally, the help switch is : 
 
-	--help -h
+    --help -h
 
-	Display minimal usage summary.
+    Display minimal usage summary.
 
 The screen resolution can be manually set because _norama-view_ does not manage multi-screen plateforms.
 
