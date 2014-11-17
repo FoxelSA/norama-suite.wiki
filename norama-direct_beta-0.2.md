@@ -53,8 +53,8 @@ The _norama-direct_ software expects the following switches, arguments and param
     mappign is waited as input. If this switch is given, the following
     parameters have to be given : 
 
-        --rect-width, --rect-height (or --seed), --azimuth, --heading,
-        --elevation, --roll, --apperture
+        --rect-width, --rect-height (or --seed), --azimuth, --elevation, 
+        --roll, --apperture
 
     in order to perform the projection.
 
