@@ -161,3 +161,8 @@ Finally, the help switch is :
 
 ## Demonstration
 
+Considering the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-direct/equirectangular.jpg?raw=true" width="512"> 
+</p>
