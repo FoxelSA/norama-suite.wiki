@@ -1,6 +1,6 @@
 ## Overview - norama-suite 0.2 (v0.2)
 
-This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to _libgnomonic_ and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. Il also comes with tools as panorama viewer to complete the suite.
+This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to _libgnomonic_ and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. Il also comes with a panorama viewer to complete the suite.
 
 ## Presentation
 
