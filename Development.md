@@ -10,12 +10,6 @@ This page gives access to development history. It gives the added features docum
 * [norama-rotate](norama-rotate_beta 0.2)
 * [norama-view](norama-view_beta 0.2)
 
-_(Removal stack)_
-
-* [norama-eqr2gnomo](norama-eqr2gnomo_beta 0.2)
-* [norama-gnomo2eqr](norama-gnomo2eqr_beta 0.2)
-* [norama-tile2gnomo](norama-tile2gnomo_beta 0.2)
-
 **Beta 0.1 - Release 0.1 (v0.1)**
 
 * [Home page of release 0.1 (v0.1)](Home)
