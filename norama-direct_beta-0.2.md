@@ -167,10 +167,10 @@ As demonstration, we consider the apperture-specific projection algorithm by con
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-direct/equirectangular.jpg?raw=true" width="512"> 
 </p>
 
-Considering an _azmiuth_ angle of _90_ degrees, a _elevation_ angle of _22_ degrees, a _roll_ angle of _11_ and an apperture parameter of _90_ degrees, the follwing rectilinear image is extracted : 
+Considering an _azmiuth_ angle of _90_ degrees, a _elevation_ angle of _22_ degrees, a _roll_ angle of _11_ degrees and an apperture parameter of _90_ degrees, the follwing rectilinear image is extracted : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-direct/rectilinear.jpg?raw=true" width="256"> 
 </p>
 
-A fast _bipentic_ interpolation was considered to generates the previous image. The other projection algorithms works the same way except that starting from a tile rather than a entire mapping imply more complication in the projection angle specification.
+A fast _bipentic_ interpolation was considered to generates the previous image. The other projection algorithms work the same way except that starting from a tile rather than a entire mapping imply more complication in the projection angle specification.
