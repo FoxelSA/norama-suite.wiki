@@ -4,6 +4,160 @@ The _norama-invert_ software offers the possibility to perform invert operation 
 
 ## Usage
 
+The _norama-direct_ software expects the following switches, arguments and parameters. Starting with the execution switches : 
+
+    --generic -N
+
+    This swicth indicates that the libgnomonic projection projection
+    has to be used. It follows that an equirectangular tile is waited
+    as input. If this switch is given, the following parameters have to
+    be given : 
+
+        --rect-width, --rect-height (or --seed), --map-width, --map-height,
+        --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --elevation, 
+        --roll, --focal, --pixel
+
+    in order to perform the projection.
+
+    --elphel -E
+
+    This switch indicates that the libgnomonic Elphel-specific projection
+    has to be used. It follows that an equirectangular tile is waited
+    as input. If this switch is given, the following parameters have to
+    be given : 
+
+        --rect-width, --rect-height (or --seed), --map-width, --map-height,
+        --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --heading,
+        --elevation, --roll, --focal, --pixel
+
+    in order to perform the projection.
+
+    --center -T
+
+    This switch indicates that the libgnomonic center-specific projection
+    has to be used. It follows that an equirectangular tile is waited
+    as input. If this switch is given, the following parameters have to
+    be given : 
+
+        --rect-width, --rect-height (or --seed), --map-width, --map-height,
+        --tile-x, --tile-y, --azimuth, --roll, --focal, --pixel
+
+    in order to perform the projection.
+
+    --complete -P
+
+    This switch indicates that the libgnomonic apperture-specific
+    projection has to be used. It follows that an entire equirectangular
+    mappign is waited as input. If this switch is given, the following
+    parameters have to be given : 
+
+        --rect-width, --rect-height (or --seed), --azimuth, --elevation, 
+        --roll, --apperture
+
+    in order to perform the projection.
+
+    --force-rgb -F
+
+    This switch force the input image to be interpreted as three
+    chromatic layers image. It means that even transparency channel
+    is provided with the input image, it will not be used.
+
+    --clear -C
+
+    This switch indicates that the output buffer has to be initialized
+    befor projection. If a seed image is provided, it is then erased.
+    The clear color is set using : 
+
+        --red, --green, --blue
+
+    parameters.
+
+The stream arguments and parameters are : 
+
+    --input -i
+
+    Path of the input equirectangular image, tile or entire mapping.
+
+    --output -o
+
+    Path of the output rectilinear image.
+
+    --seed -s
+
+    Path of the rectilinear image to use as seed of the output rectilinear 
+    image. This allows to initialize the rectilinear image in case the
+    input image provides an alpha channel.
+
+    --eqr-width -k, --eqr-height -l
+
+    Size, in pixel, of the output equirectangular image to create. If a seed is
+    specified, those parameters are ignored.
+
+    --map-width -W, --map-height -H
+
+    When an equirectangular tile is considered as input, the size, in pixels,
+    of the entire mapping from which it come from, has to be given through
+    those parameters.
+
+    --tile-x -X, --tile-y -Y
+
+    When an equirectangular tile is considered as input, the position, in
+    pixels, of the top-left corner of the tile in the entire mapping has to
+    be given through those parameters.
+
+Considering the projection configuration arguments and parameters : 
+
+    --apperture -u
+
+    Apperture angle, in degrees, of the projection. This parameter is
+    only considered by the apperture-specific algorithm.
+
+    --sight-x -x, --sight-y -y
+
+    Position on rectilinear tile, in floating pixels, of the center of the
+    gnomonic projection.
+
+    --azimuth -a, --heading -d, --elevation -e, --roll -r
+
+    Angular positions, in degrees, of the gnomonic projection center. The 
+    heading angle has to be considered as an azimuth angleThe norama-invert software offers the possibility to perform invert operation of every projection implemented in the norama-direct software. As a result, it usage is stricly the same as the norama-direct software except that input and output role of the image is reverted.
+Usage correction and
+    this correction is only considered by the Elphel-specific projection.
+
+    --focal -f
+
+    Focal length of the recilinear image, view as a virtual camera sensor,
+    given in millimeters.
+
+    --pixel -p
+
+    Pixel size of the rectilinear image, view as a virtual camera sensor,
+    given in millimeter and assumed to be identical in both direction.
+
+The interpolation method arguments and parameters are :
+
+    --interpolation -n
+
+    Interpolation method to use for output image computation. The possible
+    methods are : 
+
+        bilinearf | bicubicf | bipenticf | bihepticf
+
+    given in growing complexity order.
+
+The parallelization arguments and parameters are : 
+
+    --threads -t
+
+    This parameter is used to override the default thread count for
+    performence improvement.
+
+Finally, the help switch is : 
+
+    --help -h
+
+    Display minimal usage summary.
+
 ## Demonstration
 
 For the demonstration, we consider the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
