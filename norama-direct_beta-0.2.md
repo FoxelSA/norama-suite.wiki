@@ -25,19 +25,38 @@ The _norama-direct_ software expects the following switches, arguments and param
 
     This switch indicates that the libgnomonic Elphel-specific projection
     has to be used. It follows that an equirectangular tile is waited
-    as input.
+    as input. If this switch is given, the following parameters have to
+    be given : 
+
+        --rect-width, --rect-height (or --seed), --map-width, --map-height,
+        --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --heading,
+        --elevation, --roll, --focal, --pixel
+
+    in order to perform the projection.
 
     --center -T
 
     This switch indicates that the libgnomonic center-specific projection
     has to be used. It follows that an equirectangular tile is waited
-    as input.
+    as input. If this switch is given, the following parameters have to
+    be given : 
+
+        --rect-width, --rect-height (or --seed), --map-width, --map-height,
+        --tile-x, --tile-y, --azimuth, --roll, --focal, --pixel
+
+    in order to perform the projection.
 
     --complete -P
 
     This switch indicates that the libgnomonic apperture-specific
     projection has to be used. It follows that an entire equirectangular
-    mappign is waited as input.
+    mappign is waited as input. If this switch is given, the following parameters have to
+    be given : 
+
+        --rect-width, --rect-height (or --seed), --azimuth, --heading,
+        --elevation, --roll, --apperture
+
+    in order to perform the projection.
 
     --force-rgb -F
 
