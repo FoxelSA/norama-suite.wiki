@@ -52,3 +52,15 @@ the viewer allows to navigates through mouse as if the mapping where projected o
 </p>
 
 In order to move the point of view, use the mouse by maintaining the left click. Using the right click and moving the mouse vertically allows to change the field of view. The key _R_ can be used to reset both point and field of view when _F_ only reset the field of view to its default value.
+
+## Compilation
+
+The software binary can be build using its specific makefile by simply typing in its base directory :
+
+	$ make clean && make
+
+The binary is placed in the local bin directory and is not copied in the suite main bin directory. To generate the documentation, use the command : 
+
+	$ make documentation
+
+When documentation is generated, the previous one is preliminary removed.
