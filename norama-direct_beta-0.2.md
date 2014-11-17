@@ -50,8 +50,8 @@ The _norama-direct_ software expects the following switches, arguments and param
 
     This switch indicates that the libgnomonic apperture-specific
     projection has to be used. It follows that an entire equirectangular
-    mappign is waited as input. If this switch is given, the following parameters have to
-    be given : 
+    mappign is waited as input. If this switch is given, the following
+    parameters have to be given : 
 
         --rect-width, --rect-height (or --seed), --azimuth, --heading,
         --elevation, --roll, --apperture
