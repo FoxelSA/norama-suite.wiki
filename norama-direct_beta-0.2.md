@@ -161,9 +161,16 @@ Finally, the help switch is :
 
 ## Demonstration
 
-As demonstration, we consider the apperture-specific projection algorithm, 
-Considering the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+As demonstration, we consider the apperture-specific projection algorithm by considering the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-direct/equirectangular.jpg?raw=true" width="512"> 
 </p>
+
+Considering an _azmiuth_ angle of _90_ degrees, a _elevation_ angle of _22_ degrees, a _roll_ angle of _11_ and an apperture parameter of _90_ degrees, the follwing rectilinear image is extracted : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-direct/rectilinear.jpg?raw=true" width="512"> 
+</p>
+
+A fast _bipentic_ interpolation was considered to generates the previous image. The other projection algorithms works the same way except that starting from a tile rather than a entire mapping imply more complication in the projection angle specification.
