@@ -1,10 +1,23 @@
 ## Overview - norama-suite 0.2 (v0.2)
 
-This software suite offers tools for numerical panoramas manipulation. Mainly based on equirectangular mappings, the _norama-suite_ tools are each designed to solve a single task on panoramas, in order to maintain a good modularity of the suite. A typical example is given by rectilinear mappings extraction from a entire equirectangular mapped image.
+This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide a front-end to _libgnomonic_ and its algorithms. It then offers an interface to projections and transformations features implemented in the gnomonic library. Il also comes with tools as panorama viewer to complete the suite.
 
 ## Presentation
 
-Each tool of the _norama-suite_ are presented here considering the problem they solve as their documentation framework. A page is dedicated for each tool provided by the _norama-suite_.
+Each tool of the _norama-suite_ are presented here considering the problem it solves as its documentation framework. The following pages are related to gnomonic projection and their implemented inverse : 
+
+* [norama-direct](norama-direct_beta 0.2)
+* [norama-invert](norama-invert_beta 0.2)
+
+The following page gives the documentation about the interface to mappings transformation such as rotation : 
+
+* [norama-rotate](norama-rotate_beta 0.2)
+
+Finally, the suite comes with a panorama viewer that is documented throught the following page : 
+
+* [norama-view](norama-view_beta 0.2)
+
+The development of the suite is deeply linked to the development of _libgnomonic_ for which it is a user interface.
 
 ## Development
 
