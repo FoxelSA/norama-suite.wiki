@@ -15,13 +15,13 @@ For the demonstration, we consider the following equirectangular mapping [_(copy
 The goal is here to use both _norama-direct_ and _norama-invert_ software to perform a correction of the mapping in the area where mapping distortions are the worst. The idea is to remove the tripod of the camera. The following rectilinear image is then computed with an _elevation_ angle of minus _90_ degrees : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/rectilinear.jpg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/rectilinear.jpg?raw=true" width="256"> 
 </p>
 
 The tripod removal is performed on the rectilinear image that cancel the distortion of the entire mapping as illustrated on the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/rectilinear-edit.jpg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/rectilinear-edit.jpg?raw=true" width="256"> 
 </p>
 
 Using the _norama-invert_ software, the edited rectilinear image is considered as input image and is drawn back in the original mapping : 
