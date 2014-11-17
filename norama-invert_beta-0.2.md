@@ -120,8 +120,7 @@ Considering the projection configuration arguments and parameters :
     --azimuth -a, --heading -d, --elevation -e, --roll -r
 
     Angular positions, in degrees, of the gnomonic projection center. The 
-    heading angle has to be considered as an azimuth angleThe norama-invert software offers the possibility to perform invert operation of every projection implemented in the norama-direct software. As a result, it usage is stricly the same as the norama-direct software except that input and output role of the image is reverted.
-Usage correction and
+    heading angle has to be considered as an azimuth angle correction and
     this correction is only considered by the Elphel-specific projection.
 
     --focal -f
