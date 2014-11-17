@@ -4,7 +4,7 @@ The _norama-invert_ software offers the possibility to perform invert operation 
 
 ## Usage
 
-The _norama-direct_ software expects the following switches, arguments and parameters. Starting with the execution switches : 
+The _norama-invert_ software expects the following switches, arguments and parameters. Starting with the execution switches : 
 
     --generic -N
 
