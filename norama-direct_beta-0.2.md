@@ -12,7 +12,14 @@ The _norama-direct_ software expects the following switches, arguments and param
 
     This swicth indicates that the libgnomonic projection projection
     has to be used. It follows that an equirectangular tile is waited
-    as input.
+    as input. If this switch is given, the following parameters have to
+    be given : 
+
+        --rect-width, --rect-height (or --seed), --map-width, --map-height,
+        --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --elevation, 
+        --roll, --focal, --pixel
+
+    in order to perform the projection.
 
     --elphel -E
 
