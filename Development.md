@@ -5,6 +5,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.2 - Release 0.2 (v0.2)**
 
 * [Home page of release 0.2 (v0.2)](Home_beta 0.2)
+* [norama-invert](norama-invert_beta 0.2)
 * [norama-direct](norama-direct_beta 0.2)
 * [norama-rotate](norama-rotate_beta 0.2)
 * [norama-view](norama-view_beta 0.2)
