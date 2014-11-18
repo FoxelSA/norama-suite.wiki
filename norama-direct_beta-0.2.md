@@ -41,7 +41,8 @@ The _norama-direct_ software expects the following switches, arguments and param
     be given : 
 
         --rect-width, --rect-height (or --seed), --map-width, --map-height,
-        --tile-x, --tile-y, --azimuth, --roll, --focal, --pixel
+        --tile-x, --tile-y, --azimuth, --elevation, --roll, --focal,
+        --pixel
 
     in order to perform the projection.
 
