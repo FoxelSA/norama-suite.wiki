@@ -18,7 +18,7 @@ Presentation : transformation tools
 
 ## Dependencies
 
-The _norama-suite_ comes with the following dependencies : 
+The _norama-suite_ comes with the following external dependencies : 
 
 * __OpenCV 2.4.6__ <[OpenCV repository](https://github.com/Itseez/opencv/tree/2.4.6)>
 
