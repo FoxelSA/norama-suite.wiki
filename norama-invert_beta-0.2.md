@@ -184,7 +184,7 @@ Using the _norama-invert_ software, the edited rectilinear image is considered a
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/equirectangular-edit.jpg?raw=true" width="512"> 
 </p>
 
-For this last operation, the original equirectangular mapping is considered as output image seed. As a result, it is not necessary to provide the output image resolution, implicitely given by the seed image. Moreover, the invert projection parameters are the strict same as the parameters used for rectilinear image computation.
+For this last operation, the original equirectangular mapping is considered as output image seed. As a result, it is not necessary to provide the output image resolution, implicitly given by the seed image. Moreover, the invert projection parameters are the strict same as the parameters used for rectilinear image computation.
 
 ## Compilation
 
