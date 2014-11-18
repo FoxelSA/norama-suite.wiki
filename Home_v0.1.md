@@ -16,10 +16,6 @@ Presentation : transformation tools
 
 * [norama-rotate](norama-rotate_v0.1)
 
-## Development
-
-The _norama-suite_ current release is 0.1 (v0.1). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
-
 ## Dependencies
 
 The _norama-suite_ comes with the following dependencies : 
