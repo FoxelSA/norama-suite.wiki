@@ -121,9 +121,10 @@ Considering the projection arguments and parameters :
 
     --azimuth -a, --heading -d, --elevation -e, --roll -r
 
-    Angular positions, in degrees, of the gnomonic projection center according
-    to the mapped sphere. The heading angle has to be considered as an azimuth 
-    angle correction and it is only considered by the Elphel-specific projection.
+    Angular positions, in degrees, of the gnomonic projection center
+    according to the mapped sphere. The heading angle has to be 
+    considered as an azimuth angle correction and it is only considered 
+    by the Elphel-specific projection.
 
     --focal -f
 
