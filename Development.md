@@ -13,7 +13,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.1 - Release 0.1 (v0.1)**
 
 * [Home page of release 0.1 (v0.1)](Home_v0.1)
-* [norama-eqr2gnomo](norama-eqr2gnomo)
-* [norama-gnomo2eqr](norama-gnomo2eqr)
-* [norama-tile2gnomo](norama-tile2gnomo)
-* [norama-rotate](norama-rotate)
+* [norama-eqr2gnomo](norama-eqr2gnomo_v0.1)
+* [norama-gnomo2eqr](norama-gnomo2eqr_v0.1)
+* [norama-tile2gnomo](norama-tile2gnomo_v0.1)
+* [norama-rotate](norama-rotate_v0.1)
