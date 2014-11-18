@@ -44,8 +44,6 @@ Finally, the help switch is :
 
     Display minimal usage summary.
 
-The software execution speed depends mostly on the size of the equirectangular mapping and the selected interpolation method.
-
 ## Demonstration
 
 The software results are illustrated using the following equirectangular mapping of a panorama taken with an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) near the summit of the Jungfrau in Switzerland : 
