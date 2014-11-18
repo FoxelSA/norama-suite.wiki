@@ -9,8 +9,9 @@ The _norama-invert_ software expects the following switches, arguments and param
     --generic -N
 
     This swicth indicates that the libgnomonic generic projection has
-    to be used. It follows that an equirectangular tile is provided as output.
-    If this switch is given, the following parameters have to be given : 
+    to be used. It follows that an equirectangular tile is provided as 
+    output. If this switch is given, the following parameters have to be
+    given : 
 
         --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
         --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --elevation, 
