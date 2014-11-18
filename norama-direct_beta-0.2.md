@@ -107,7 +107,7 @@ The stream arguments and parameters are :
     pixels, of the top-left corner of the tile in the entire mapping has to
     be given through those parameters.
 
-Considering the projection configuration arguments and parameters : 
+Considering the projection arguments and parameters : 
 
     --apperture -u
 
