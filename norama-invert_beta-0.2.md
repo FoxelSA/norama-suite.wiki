@@ -166,7 +166,7 @@ For the demonstration, we consider the following equirectangular mapping [_(copy
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/equirectangular.jpg?raw=true" width="512"> 
 </p>
 
-The goal is here to use both _norama-direct_ and _norama-invert_ software to perform a correction of the mapping in the area where mapping distortions are the worst. The idea is to remove the tripod of the camera. The following rectilinear image is then computed with an _elevation_ angle of minus _90_ degrees : 
+The goal is here to use both _norama-direct_ and _norama-invert_ software to perform an edition of the mapping in the area where mapping distortions are the worst. The idea is to remove the tripod of the camera. The following rectilinear image is then computed with an _elevation_ angle of minus _90_ degrees : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/rectilinear.jpg?raw=true" width="256"> 
