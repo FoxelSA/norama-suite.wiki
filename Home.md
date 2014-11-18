@@ -1,4 +1,4 @@
-## Overview - norama-suite 0.2 (v0.2)
+## Overview - norama-suite 0.2
 
 This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to _libgnomonic_ and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. Il also comes with a panorama viewer to complete the suite.
 
@@ -35,9 +35,9 @@ the following external dependency :
 
 and the following provided sub-modules : 
 
-* __libgnomonic 0.2.1 (v0.2.1)__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.2.1)>
+* __libgnomonic 0.2.1__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.2.1)>
 
-* __libinter 0.2 (v0.2)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
+* __libinter 0.2__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.2)>
 
 Documentation is build using doxygen.
 
