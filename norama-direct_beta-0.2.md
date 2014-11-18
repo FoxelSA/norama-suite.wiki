@@ -2,7 +2,7 @@
 
 The _norama-direct_ software allows to performs gnomonic projections to extract rectilinear images from equirectangular mapping or tile of equirectangular mapping. This software is a front-end to the projection algorithms offered by _libgnomonic_.
 
-According to parameters and swicthes, the software can extract rectilinear from tile or entire mapping using different way of specifying the projection parameters. See _libgnomonic_ documentation for more information.
+According to parameters and swicthes, the software can extract rectilinear images from tiles or entire mappings using different way to specifying the projection parameters, each corresponding to a simplification of the generic algorithm parameters specification.
 
 ## Usage
 
