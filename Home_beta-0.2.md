@@ -25,7 +25,7 @@ The _norama-suite_ current release is 0.2 (v0.2). The master branch contains the
 
 ## Dependencies
 
-The norama-suite comes with the following package (Ubuntu/Debian) dependencies : 
+The _norama-suite_ comes with the following package (Ubuntu/Debian) dependencies : 
 
 * __libx11-dev__
 
