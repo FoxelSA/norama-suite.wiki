@@ -52,7 +52,7 @@ The software results are illustrated using the following equirectangular mapping
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-rotate/jungfrau-raw.jpg?raw=true" height="256" width="512"> 
 </p>
 
-Two angles are used to bring the scene horizon back on the horizon of the equirectangular mapping, an _elevation_ angle of _18_ degrees and a _roll_ angle of _2_ degrees. The obtained equirectangular mapping image is given below : 
+Two angles are used to bring the scene horizon back on the horizon of the equirectangular mapping : an _elevation_ angle of _18_ degrees and a _roll_ angle of _2_ degrees. The obtained equirectangular mapping image is given below : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-rotate/jungfrau-rotated.jpg?raw=true" height="256" width="512"> 
