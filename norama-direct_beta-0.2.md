@@ -86,9 +86,9 @@ The stream arguments and parameters are :
 
     --seed -s
 
-    Path of the rectilinear image to use as seed of the output rectilinear 
-    image. This allows to initialize the rectilinear image in case the
-    input image provides an alpha channel.
+    Path of the rectilinear image to use as seed of the output image.
+    This allows to initialize the rectilinear image in case the input
+    image provides an alpha channel.
 
     --rect-width -k, --rect-height -l
 
