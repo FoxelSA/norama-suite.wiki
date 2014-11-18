@@ -24,7 +24,7 @@ The _norama-suite_ current release is 0.1 (v0.1). The master branch contains the
 
 The _norama-suite_ comes with the following dependencies : 
 
-* __OpenCV 2.4.6__
+* __OpenCV 2.4.6__ <[OpenCV repository](https://github.com/Itseez/opencv/tree/2.4.6)>
 
 and the following provided sub-modules : 
 
