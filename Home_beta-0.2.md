@@ -13,7 +13,7 @@ The following page documents the interface to mappings rotation transform :
 
 * [norama-rotate](norama-rotate_beta 0.2)
 
-Finally, the suite comes with a panorama viewer that is documented through the following page : 
+Finally, the suite comes with a panorama viewer documented on the following page : 
 
 * [norama-view](norama-view_beta 0.2)
 
