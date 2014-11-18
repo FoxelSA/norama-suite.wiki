@@ -134,7 +134,7 @@ Considering the projection arguments and parameters :
     --pixel -p
 
     Pixel size of the rectilinear image, view as a virtual camera sensor,
-    given in millimeter and assumed to be identical in both direction.
+    given in millimeter and assumed to be identical in both directions.
 
 The interpolation method arguments and parameters are :
 
