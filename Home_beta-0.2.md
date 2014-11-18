@@ -9,7 +9,7 @@ Each tool of the _norama-suite_ are presented here considering the problem it so
 * [norama-direct](norama-direct_beta 0.2)
 * [norama-invert](norama-invert_beta 0.2)
 
-The following page gives the documentation about the interface to mappings transformation such as rotation : 
+The following page documents the interface to mappings transformation such as rotation : 
 
 * [norama-rotate](norama-rotate_beta 0.2)
 
