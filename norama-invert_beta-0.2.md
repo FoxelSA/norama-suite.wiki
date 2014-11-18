@@ -21,11 +21,11 @@ The _norama-invert_ software expects the following switches, arguments and param
     --elphel -E
 
     This switch indicates that the libgnomonic Elphel-specific projection
-    has to be used. It follows that an equirectangular tile is waited
-    as input. If this switch is given, the following parameters have to
+    has to be used. It follows that an equirectangular tile is provided
+    as output. If this switch is given, the following parameters have to
     be given : 
 
-        --rect-width, --rect-height (or --seed), --map-width, --map-height,
+        --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
         --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --heading,
         --elevation, --roll, --focal, --pixel
 
@@ -34,11 +34,11 @@ The _norama-invert_ software expects the following switches, arguments and param
     --center -T
 
     This switch indicates that the libgnomonic center-specific projection
-    has to be used. It follows that an equirectangular tile is waited
-    as input. If this switch is given, the following parameters have to
+    has to be used. It follows that an equirectangular tile is provided
+    as output. If this switch is given, the following parameters have to
     be given : 
 
-        --rect-width, --rect-height (or --seed), --map-width, --map-height,
+        --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
         --tile-x, --tile-y, --azimuth, --elevation, --roll, --focal,
         --pixel
 
@@ -48,10 +48,10 @@ The _norama-invert_ software expects the following switches, arguments and param
 
     This switch indicates that the libgnomonic apperture-specific
     projection has to be used. It follows that an entire equirectangular
-    mappign is waited as input. If this switch is given, the following
+    mappign is provided as output. If this switch is given, the following
     parameters have to be given : 
 
-        --rect-width, --rect-height (or --seed), --azimuth, --elevation, 
+        --eqr-width, --eqr-height (or --seed), --azimuth, --elevation, 
         --roll, --apperture
 
     in order to perform the projection.
@@ -76,36 +76,36 @@ The stream arguments and parameters are :
 
     --input -i
 
-    Path of the input equirectangular image, tile or entire mapping.
+    Path of the input rectilinear image.
 
     --output -o
 
-    Path of the output rectilinear image.
+    Path of the output equirectangular image, tile or entire mapping.
 
     --seed -s
 
-    Path of the rectilinear image to use as seed of the output rectilinear 
-    image. This allows to initialize the rectilinear image in case the
-    input image provides an alpha channel.
+    Path of the equirectangular image to use as seed of the output  
+    equirectangular image. This allows to initialize the equirectangular
+    image in case the input image provides an alpha channel.
 
     --eqr-width -k, --eqr-height -l
 
-    Size, in pixel, of the output equirectangular image to create. If a seed is
+    Size, in pixels, of the output equirectangular image to create. If a seed is
     specified, those parameters are ignored.
 
     --map-width -W, --map-height -H
 
-    When an equirectangular tile is considered as input, the size, in pixels,
-    of the entire mapping from which it come from, has to be given through
+    When an equirectangular tile is considered as output, the size, in pixels,
+    of the entire mapping from which it belong to, has to be given through
     those parameters.
 
     --tile-x -X, --tile-y -Y
 
-    When an equirectangular tile is considered as input, the position, in
+    When an equirectangular tile is considered as output, the position, in
     pixels, of the top-left corner of the tile in the entire mapping has to
     be given through those parameters.
 
-Considering the projection configuration arguments and parameters : 
+Considering the projection arguments and parameters : 
 
     --apperture -u
 
@@ -125,13 +125,14 @@ Considering the projection configuration arguments and parameters :
 
     --focal -f
 
-    Focal length of the recilinear image, view as a virtual camera sensor,
-    given in millimeters.
+    Focal length of the recilinear input image, view as a virtual camera
+    sensor, given in millimeters.
 
     --pixel -p
 
-    Pixel size of the rectilinear image, view as a virtual camera sensor,
-    given in millimeter and assumed to be identical in both direction.
+    Pixel size of the rectilinear input image, view as a virtual camera
+    sensor, given in millimeter and assumed to be identical in both
+    direction.
 
 The interpolation method arguments and parameters are :
 
