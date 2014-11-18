@@ -8,13 +8,13 @@ Each tool of the _norama-suite_ are presented here considering the problem they 
 
 Presentation : projection tools
 
-* [norama-eqr2gnomo](norama-eqr2gnomo) <br>
-* [norama-gnomo2eqr](norama-gnomo2eqr) <br>
-* [norama-tile2gnomo](norama-tile2gnomo)
+* [norama-eqr2gnomo](norama-eqr2gnomo_v0.1) <br>
+* [norama-gnomo2eqr](norama-gnomo2eqr_v0.1) <br>
+* [norama-tile2gnomo](norama-tile2gnomo_v0.1)
 
 Presentation : transformation tools
 
-* [norama-rotate](norama-rotate)
+* [norama-rotate](norama-rotate_v0.1)
 
 ## Development
 
