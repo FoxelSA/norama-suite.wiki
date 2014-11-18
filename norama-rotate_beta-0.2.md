@@ -23,8 +23,13 @@ Rotation arguments and parameters :
 Interpolation method arguments and parameters :
 
     --interpolation -n
-	
-    Interpolation method : bilinearf, bicubicf, bipenticf or bihepticf.
+
+    Interpolation method to use for output image computation. The possible
+    methods are : 
+
+        bilinearf | bicubicf | bipenticf | bihepticf
+
+    given in growing complexity order.
 
 The parallelization arguments and parameters are : 
 
