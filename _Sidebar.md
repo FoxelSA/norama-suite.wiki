@@ -1,16 +1,16 @@
 <br>
 &nbsp; [Home](home)
 
-&nbsp; Pages : projection tools
+&nbsp; Section : projection tools
 
 * [norama-direct](norama-direct)
 * [norama-invert](norama-invert)
 
-&nbsp; Pages : transformation tools
+&nbsp; Section : transformation tools
 
 * [norama-rotate](norama-rotate)
 
-&nbsp; Pages : display tools
+&nbsp; Section : display tools
 
 * [norama-view](norama-view)
 
