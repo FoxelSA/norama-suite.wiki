@@ -172,7 +172,7 @@ The goal is here to use both _norama-direct_ and _norama-invert_ software to per
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/rectilinear.jpg?raw=true" width="256"> 
 </p>
 
-The tripod removal is performed on the rectilinear image, that cancel the distortion of the entire mapping, as illustrated on the following image : 
+The tripod removal is performed on the rectilinear image, that cancel the distortion of the mapping, as illustrated on the following image : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-invert/rectilinear-edit.jpg?raw=true" width="256"> 
