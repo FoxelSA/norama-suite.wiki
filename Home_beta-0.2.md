@@ -17,7 +17,7 @@ Finally, the suite comes with a panorama viewer that is documented through the f
 
 * [norama-view](norama-view_beta 0.2)
 
-The development of the suite is deeply linked to the development of _libgnomonic_ for which it is a user interface.
+More information on frame and rotation matrix can be found in the _libgnomonic_ documentation.
 
 ## Development
 
