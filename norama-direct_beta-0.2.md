@@ -92,7 +92,7 @@ The stream arguments and parameters are :
 
     --rect-width -k, --rect-height -l
 
-    Size, in pixel, of the output rectilinear image to create. If a seed is
+    Size, in pixels, of the output rectilinear image to create. If a seed is
     specified, those parameters are ignored.
 
     --map-width -W, --map-height -H
