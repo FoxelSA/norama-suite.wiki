@@ -49,7 +49,7 @@ The _norama-invert_ software expects the following switches, arguments and param
 
     This switch indicates that the libgnomonic apperture-specific
     projection has to be used. It follows that an entire equirectangular
-    mappign is provided as output. If this switch is given, the following
+    mapping is provided as output. If this switch is given, the following
     parameters have to be given : 
 
         --eqr-width, --eqr-height (or --seed), --azimuth, --elevation, 
