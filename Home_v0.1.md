@@ -1,4 +1,4 @@
-## Overview - norama-suite 0.1 (v0.1)
+## Overview - norama-suite 0.1
 
 This software suite offers tools for numerical panoramas manipulation. Mainly based on equirectangular mappings, the _norama-suite_ tools are each designed to solve a single task on panoramas, in order to maintain a good modularity of the suite. A typical example is given by rectilinear mappings extraction from a entire equirectangular mapped image.
 
@@ -28,9 +28,9 @@ The _norama-suite_ comes with the following dependencies :
 
 and the following provided sub-modules : 
 
-* __libgnomonic 0.1 (v0.1)__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.1)>
+* __libgnomonic 0.1__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.1)>
 
-* __libinter 0.1 (v0.1)__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)>
+* __libinter 0.1__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.1)>
 
 Documentation is build using doxygen.
 
