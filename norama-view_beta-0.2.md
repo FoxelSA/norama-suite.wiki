@@ -51,7 +51,7 @@ the viewer allows to navigates through mouse as if the mapping where projected o
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-view/viewer-capture.jpg?raw=true" width="512"> 
 </p>
 
-In order to move the point of view, use the mouse by maintaining the left click. Using the right click and moving the mouse vertically allows to change the field of view. The key _R_ can be used to reset both point and field of view when _F_ only reset the field of view to its default value.
+In order to move the point of view, the mouse has to be moved maintaining the left click. Using the right click and moving the mouse vertically allows to change the field of view. The key _R_ can be used to reset both point and field of view when _F_ only reset the field of view to its default value.
 
 ## Compilation
 
