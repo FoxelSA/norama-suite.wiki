@@ -2,6 +2,8 @@
 
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
+**Beta 1.0 - Release 1.0 (v1.0)** - (Feburary 20, 2015)
+
 **Beta 0.2 - Release 0.2 (v0.2)**
 
 * [Home page of release 0.2 (v0.2)](Home_beta 0.2)
