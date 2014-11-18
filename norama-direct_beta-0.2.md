@@ -173,7 +173,7 @@ Considering an _azmiuth_ angle of _90_ degrees, a _elevation_ angle of _22_ degr
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_2/norama-direct/rectilinear.jpg?raw=true" width="256"> 
 </p>
 
-A fast _bipentic_ interpolation was considered to generates the previous image. The other projection algorithms work the same way except that starting from a tile rather than a entire mapping imply more complication in the projection angle specification.
+A fast _bipentic_ interpolation was considered to generates the previous image. The other projection algorithms work the same except that a correlation is introduced between gnomonic center angular position and the position (and the size) of the tile in the entire mapping from which the tile extracted.
 
 ## Compilation
 
