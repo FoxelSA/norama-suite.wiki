@@ -22,7 +22,7 @@ The following optimization arguments and parameters can be considered :
     --scale -s
 
     This parameter allows to decrease, or increase, the size of the
-    display buffer. This can be used to decrease the computation.
+    display buffer. This can be used to decrease the computation load.
 
     --width -x, --height -y
 
