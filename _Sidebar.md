@@ -1,16 +1,18 @@
 <br>
 &nbsp; [Home](home)
 
-&nbsp; Presentation : projection tools
+&nbsp; Pages : projection tools
 
- * [norama-eqr2gnomo](norama-eqr2gnomo)
- * [norama-gnomo2eqr](norama-gnomo2eqr)
- * [norama-tile2gnomo](norama-tile2gnomo)
+* [norama-direct](norama-direct)
+* [norama-invert](norama-invert)
 
-&nbsp; Presentation : transformation tools
+&nbsp; Pages : transformation tools
 
- * [norama-rotate](norama-rotate)
+* [norama-rotate](norama-rotate)
 
+&nbsp; Pages : display tools
+
+* [norama-view](norama-view)
 
 &nbsp; Development : logs
 
