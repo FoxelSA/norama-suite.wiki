@@ -27,7 +27,7 @@ The following optimization arguments and parameters can be considered :
     --width -x, --height -y
 
     Those parameters allow to manually specify the screen resolution that
-    that induce the size of the display buffer.
+    imply the size of the display buffer.
 
 Finally, the help switch is : 
 
