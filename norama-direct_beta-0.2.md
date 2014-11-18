@@ -98,7 +98,7 @@ The stream arguments and parameters are :
     --map-width -W, --map-height -H
 
     When an equirectangular tile is considered as input, the size, in pixels,
-    of the entire mapping from which it come from, has to be given through
+    of the entire mapping from which it comes from has to be given through
     those parameters.
 
     --tile-x -X, --tile-y -Y
