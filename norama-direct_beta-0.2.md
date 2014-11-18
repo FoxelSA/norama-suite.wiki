@@ -116,7 +116,7 @@ Considering the projection arguments and parameters :
 
     --sight-x -x, --sight-y -y
 
-    Position on rectilinear tile, in floating pixels, of the center of the
+    Position on rectilinear image, in floating pixels, of the center of the
     gnomonic projection.
 
     --azimuth -a, --heading -d, --elevation -e, --roll -r
