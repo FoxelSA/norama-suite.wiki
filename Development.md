@@ -5,6 +5,10 @@ This page gives access to development history. It gives the added features docum
 **Beta 1.0 - Release 1.0 (master) (March 13, 2015)**
 
 * [Home page of release 1.0 (v1.0)](Home_beta 1.0)
+* [norama-direct](norama-direct_beta 1.0)
+* [norama-invert](norama-invert_beta 1.0)
+* [norama-rotate](norama-rotate_beta 1.0)
+* [norama-view](norama-view_beta 1.0)
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
