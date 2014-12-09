@@ -1,0 +1,72 @@
+## Overview - norama-suite 1.0
+
+This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to _libgnomonic_ and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. Il also comes with a panorama viewer to complete the suite.
+
+## Presentation
+
+Each tool of the _norama-suite_ are presented here considering the problem it solves as its documentation framework. The following pages are related to gnomonic projections and their implemented inverses : 
+
+* [norama-direct](norama-direct)
+* [norama-invert](norama-invert)
+
+The following page documents the interface to mappings rotation transform : 
+
+* [norama-rotate](norama-rotate)
+
+Finally, the suite comes with a panorama viewer documented on the following page : 
+
+* [norama-view](norama-view)
+
+More information about frame and rotation matrix used in projection and transformation algorithms can be found in the _libgnomonic_ documentation.
+
+## Development
+
+The _norama-suite_ current release is 1.0 (v1.0). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+
+## Dependencies
+
+The _norama-suite_ comes with the following package (Ubuntu 14.04 LTS) dependencies : 
+
+* __libx11-dev__
+* __libgtk2.0-dev__
+
+the following external dependencies : 
+
+* __OpenCV 2.4.9__ <[OpenCV repository](http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.9/)>
+
+and the following provided sub-modules : 
+
+* __libgnomonic beta 1.0__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic)>
+
+* __libinter beta 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter)>
+
+Documentation is built using doxygen.
+
+## Compilation
+
+To clone the repository, use the command : 
+
+    $ git clone https://github.com/FoxelSA/norama-suite.git --recursive
+    $ cd norama-suite
+    $ git checkout v1.0
+
+To build sub-modules and binaries with make, use the command : 
+
+    $ make clean-all && make [OPENMP=false]
+
+To rebuild the binaries without rebuilding sub-modules : 
+
+    $ make clean && make build [OPENMP=false]
+
+To rebuild sub-modules only, use the command : 
+
+    $ make clean-modules && make modules [OPENMP=false]
+
+To generate the documentation, use the command : 
+
+    $ make clean-documentation && make documentation
+
+To install or uninstall the binaries on the local computer, use the commands : 
+
+    # make install
+    # make uninstall
