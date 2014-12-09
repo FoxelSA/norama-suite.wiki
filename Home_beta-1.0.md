@@ -6,16 +6,16 @@ This software suite offers tools for numerical panoramas manipulation. Mostly de
 
 Each tool of the _norama-suite_ are presented here considering the problem it solves as its documentation framework. The following pages are related to gnomonic projections and their implemented inverses : 
 
-* [norama-direct](norama-direct)
-* [norama-invert](norama-invert)
+* [norama-direct](norama-direct_beta 1.0)
+* [norama-invert](norama-invert_beta 1.0)
 
 The following page documents the interface to mappings rotation transform : 
 
-* [norama-rotate](norama-rotate)
+* [norama-rotate](norama-rotate_beta 1.0)
 
 Finally, the suite comes with a panorama viewer documented on the following page : 
 
-* [norama-view](norama-view)
+* [norama-view](norama-view_beta 1.0)
 
 More information about frame and rotation matrix used in projection and transformation algorithms can be found in the _libgnomonic_ documentation.
 
