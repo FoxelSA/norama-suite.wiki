@@ -4,6 +4,8 @@ This page gives access to development history. It gives the added features docum
 
 **Beta 1.0 - Release 1.0 (master) (March 13, 2015)**
 
+* [Home page of release 1.0 (v1.0)](Home_beta 1.0)
+
 **Beta 0.2 - Release 0.2 (v0.2)**
 
 * [Home page of release 0.2 (v0.2)](Home)
