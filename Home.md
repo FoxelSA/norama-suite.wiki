@@ -27,10 +27,11 @@ The _norama-suite_ current release is 0.2 (v0.2). The master branch contains the
 
 The _norama-suite_ comes with the following package (Ubuntu 14.04 LTS) dependencies : 
 
+* __build-essential__
 * __libx11-dev__
 * __libgtk2.0-dev__
 
-the following external dependencies : 
+and the following external dependencies : 
 
 * __OpenCV 2.4.9__ <[OpenCV repository](http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.9/)>
 
