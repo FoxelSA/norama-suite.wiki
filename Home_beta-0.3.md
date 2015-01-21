@@ -1,6 +1,6 @@
 ## Overview - norama-suite 0.3
 
-This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to _libgnomonic_ and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. The _norama-suite_ is also interfaced with _libcsps_ in order to take advantage of camera motion traking to operate panoramas. Il also comes with a panorama viewer to complete the suite.
+This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to _libgnomonic_ and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. The _norama-suite_ is also interfaced with _libcsps_ in order to take advantage of camera motion tracking to operate panoramas. Il also comes with a panorama viewer to complete the suite.
 
 ## Presentation
 
@@ -9,7 +9,7 @@ Each tool of the _norama-suite_ are presented here considering the problem it so
 * [Gnomonic projections - norama-direct](norama-direct_beta 0.3)
 * [Inverted gnomonic projections - norama-invert](norama-invert_beta 0.3)
 
-Because the suite is interfaced with _libcsps_, it is able to take advantage of camera motion and orientation traking. The following software retrieve camera orientation in order to compute panorama that are aligned with earth frame : 
+Because the suite is interfaced with _libcsps_, it is able to take advantage of camera motion and orientation tracking. The following software computes panoramas that are aligned with earth local frame : 
 
 * [Panorama earth alignment - norama-earth](norama-earth_beta 0.3)
 
