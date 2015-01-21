@@ -56,6 +56,29 @@ Finally, the help switch is :
 
 ## Demonstration
 
+Considering two panoramas taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera at Geneva city : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/raw-1.jpg?raw=true" width="512"> 
+</p>
+
+for the first one and : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/raw-2.jpg?raw=true" width="512"> 
+</p>
+
+for the second one, the _norama-earth_ software is used to compute orientation standardized version of the two panoramas. The following image gives the correction result for the frist one : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/earth-1.jpg?raw=true" width="512"> 
+</p>
+
+and the following image gives the correction result for the second one : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/earth-2.jpg?raw=true" width="512"> 
+</p>
 
 
 ## Compilation
