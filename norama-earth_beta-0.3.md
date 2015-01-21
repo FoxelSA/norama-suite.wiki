@@ -1,16 +1,34 @@
 ## Overview
 
+The _norama-earth_ software is interfaced with libcsps in order to rectify panoramas according to local earth frame. In other words, This software take advantage of orientation tracking of the camera through inertial devices in order to standardize orientation of the panoramas.
+
 ## Usage
 
 The _norama-earth_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
-    --input -i
+    --input -a
 
     Path of the equirectangular input image file.
 
-    --output -o
+    --output -b
 
     Path of the equirectangular output image file.
+
+The CSPS related arguments and parameters are : 
+
+    --path -p
+
+    Path to the CSPS directory structure containing CSPS processed data.
+
+    --imu-tag -i, --imu-mod -s
+
+    CSPS-tag of the IMU device and CSPS-module to consider for query on 
+    CSPS, respectively, used to perform the query on orientation.
+
+    --second -u, --micro-second -v
+
+    Second and micro-second parts of the timestamp used to perform the
+    query on orientation that correspond to panorama capture time.
 
 Interpolation method arguments and parameters :
 
@@ -37,6 +55,8 @@ Finally, the help switch is :
     Display minimal usage summary.
 
 ## Demonstration
+
+
 
 ## Compilation
 
