@@ -9,6 +9,7 @@ This page gives access to development history. It gives the added features docum
 * [norama-invert](norama-invert_beta 0.3)
 * [norama-rotate](norama-rotate_beta 0.3)
 * [norama-view](norama-view_beta 0.3)
+* [norama-earth](norama-earth_beta 0.3)
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
