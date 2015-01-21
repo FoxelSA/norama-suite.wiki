@@ -42,13 +42,13 @@ The screen resolution can be manually set because _norama-view_ does not manage 
 Considering the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v1_0/norama-view/equirectangular.jpg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-view/equirectangular.jpg?raw=true" width="512"> 
 </p>
 
 the viewer allows to navigates through mouse as if the mapping where projected on a sphere surrounding the point of view as illustrated on the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v1_0/norama-view/viewer-capture.jpg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-view/viewer-capture.jpg?raw=true" width="512"> 
 </p>
 
 In order to move the point of view, the mouse has to be moved maintaining the left click. Using the right click and moving the mouse vertically allows to change the field of view. The key _R_ can be used to reset both point and field of view when _F_ only reset the field of view to its default value.
