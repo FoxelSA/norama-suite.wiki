@@ -2,9 +2,9 @@
 
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 
-**Beta 1.0 - Release 1.0 (master)**
+**Beta 0.3 - Release 0.3 (master)**
 
-* [Home page of release 1.0 (v1.0)](Home_beta 1.0)
+* [Home page of release 0.3 (v0.3)](Home_beta 1.0)
 * [norama-direct](norama-direct_beta 1.0)
 * [norama-invert](norama-invert_beta 1.0)
 * [norama-rotate](norama-rotate_beta 1.0)
