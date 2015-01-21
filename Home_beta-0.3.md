@@ -9,13 +9,13 @@ Each tool of the _norama-suite_ are presented here considering the problem it so
 * [Gnomonic projections - norama-direct](norama-direct_beta 0.3)
 * [Inverted gnomonic projections - norama-invert](norama-invert_beta 0.3)
 
-The following page documents the interface to mappings rotation transform : 
-
-* [Equirectangular mapping rotation - norama-rotate](norama-rotate_beta 0.3)
-
 Because the suite is interfaced with _libcsps_, it is able to take advantage of camera motion and orientation traking. The following software retrieve camera orientation in order to compute panorama that are aligned with earth frame : 
 
 * [Panorama earth alignment - norama-earth](norama-earth_beta 0.3)
+
+The following page documents the interface to mappings rotation transform : 
+
+* [Equirectangular mapping rotation - norama-rotate](norama-rotate_beta 0.3)
 
 Finally, the suite comes with a panorama viewer documented on the following page : 
 
