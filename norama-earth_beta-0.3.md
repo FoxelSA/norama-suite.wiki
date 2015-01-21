@@ -59,13 +59,13 @@ Finally, the help switch is :
 To illustrate the software results, we consider two panoramas coming from the same capture session at Geneva city using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) mounted on a care. The following image gives the first selected panorama : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/raw-1.jpeg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/raw-1.jpg?raw=true" width="512"> 
 </p>
 
 when the following image gives the panorama taken ten seconds after the previous one : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/raw-2.jpeg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/raw-2.jpg?raw=true" width="512"> 
 </p>
 
 One can see that the panorama are attached to the camera and then to the car on which it is fixed. As a results, the reference frame, according to earth local frame, is the relative frame provided by the car. This can be seen on the equirectangular mapping on which the car as the same position even after the curve.
@@ -73,13 +73,13 @@ One can see that the panorama are attached to the camera and then to the car on 
 Using orientation tracking through _libcsps_, both panoramas are attached to earth local frame in order to standardize panorama representation. The following image gives the earth local frame attached panorama after _norama-earth_ correction : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/earth-1.jpeg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/earth-1.jpg?raw=true" width="512"> 
 </p>
 
 The following image gives the same for the second selected panorama : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/earth-2.jpeg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/earth-2.jpg?raw=true" width="512"> 
 </p>
 
 After orientation standardization through earth local frame alignment, one can see that the car is no more taken as reference frame and that the middle of each corrected equirectangular mappings point toward north direction.
