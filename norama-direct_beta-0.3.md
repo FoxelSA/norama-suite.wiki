@@ -165,13 +165,13 @@ Finally, the help switch is :
 As demonstration, we consider the apperture-specific projection algorithm throught the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v1_0/norama-direct/equirectangular.jpg?raw=true" width="512"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-direct/equirectangular.jpg?raw=true" width="512"> 
 </p>
 
 Considering an _azmiuth_ angle of _90_ degrees, a _elevation_ angle of _22_ degrees, a _roll_ angle of _11_ degrees and an apperture parameter of _90_ degrees, the follwing rectilinear image is extracted : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v1_0/norama-direct/rectilinear.jpg?raw=true" width="256"> 
+<img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-direct/rectilinear.jpg?raw=true" width="256"> 
 </p>
 
 A fast _bipentic_ interpolation was considered to generates the previous image. The other projection algorithms work the same except that a correlation is introduced between gnomonic center angular position and the position (and the size) of the tile in the entire mapping from which it is extracted.
