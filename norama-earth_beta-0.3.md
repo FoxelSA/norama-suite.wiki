@@ -14,7 +14,7 @@ The _norama-earth_ software expects the following arguments and parameters. Star
 
     Path of the equirectangular output image file.
 
-The CSPS related arguments and parameters are : 
+CSPS related arguments and parameters : 
 
     --path -p
 
