@@ -20,10 +20,15 @@ CSPS related arguments and parameters :
 
     Path to the CSPS directory structure containing CSPS processed data.
 
+    --cam-tag -c, --cam-mod -m
+
+    CSPS-tag of the camera device and CSPS-module to consider for query
+    on CSPS, respectively.
+
     --imu-tag -i, --imu-mod -s
 
     CSPS-tag of the IMU device and CSPS-module to consider for query on 
-    CSPS, respectively, used to perform the query on orientation.
+    CSPS, respectively.
 
     --second -u, --micro-second -v
 
