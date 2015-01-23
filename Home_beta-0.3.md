@@ -41,7 +41,7 @@ the following external dependencies :
 
 and the following provided sub-modules : 
 
-* __libgnomonic 0.3__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.3)>
+* __libgnomonic 0.3.1__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.3)>
 
 * __libcsps beta 0.3__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
 
