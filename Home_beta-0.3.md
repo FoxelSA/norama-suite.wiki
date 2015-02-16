@@ -21,7 +21,7 @@ Finally, the suite comes with a panorama viewer documented on the following page
 
 * [Panorama viewer - norama-view](norama-view_beta 0.3)
 
-More information about frame and rotation matrix used in projection and transformation algorithms can be found in the _libgnomonic_ documentation.
+More information about frame and rotation matrix used in projection and transformation algorithms can be found in the [_libgnomonic_](https://github.com/FoxelSA/libgnomonic/wiki) documentation.
 
 ## Development
 
