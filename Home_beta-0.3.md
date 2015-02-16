@@ -43,7 +43,7 @@ and the following provided sub-modules :
 
 * __libgnomonic 0.4__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.4)>
 
-* __libcsps beta 0.3__ <[libcsps repository](https://github.com/FoxelSA/libcsps)>
+* __libcsps 0.3__ <[libcsps repository](https://github.com/FoxelSA/libcsps/tree/v0.3)>
 
 * __libinter 0.3__ <[libinter repository](https://github.com/FoxelSA/libinter/tree/v0.3)>
 
