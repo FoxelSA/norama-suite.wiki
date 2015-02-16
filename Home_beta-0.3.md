@@ -6,20 +6,20 @@ This software suite offers tools for numerical panoramas manipulation. Mostly de
 
 Each tool of the _norama-suite_ are presented here considering the problem it solves as its documentation framework. The following pages are related to gnomonic projections and their implemented inverses : 
 
-* [Gnomonic projections - norama-direct](norama-direct_beta 0.3)
-* [Inverted gnomonic projections - norama-invert](norama-invert_beta 0.3)
+* [Gnomonic projections - norama-direct](norama-direct)
+* [Inverted gnomonic projections - norama-invert](norama-invert)
 
 Because the suite is interfaced with _libcsps_, it is able to take advantage of camera motion and orientation tracking. The following software computes panoramas that are aligned with earth local frame : 
 
-* [Panorama earth alignment - norama-earth](norama-earth_beta 0.3)
+* [Panorama earth alignment - norama-earth](norama-earth)
 
 The following page documents the interface to mappings rotation transform : 
 
-* [Equirectangular mapping rotation - norama-rotate](norama-rotate_beta 0.3)
+* [Equirectangular mapping rotation - norama-rotate](norama-rotate)
 
 Finally, the suite comes with a panorama viewer documented on the following page : 
 
-* [Panorama viewer - norama-view](norama-view_beta 0.3)
+* [Panorama viewer - norama-view](norama-view)
 
 More information about frame and rotation matrix used in projection and transformation algorithms can be found in the [_libgnomonic_](https://github.com/FoxelSA/libgnomonic/wiki) documentation.
 
@@ -41,7 +41,7 @@ the following external dependencies :
 
 and the following provided sub-modules : 
 
-* __libgnomonic 0.4__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.4)>
+* __libgnomonic 0.4.1__ <[libgnomonic repository](https://github.com/FoxelSA/libgnomonic/tree/v0.4.1)>
 
 * __libcsps 0.3__ <[libcsps repository](https://github.com/FoxelSA/libcsps/tree/v0.3)>
 
