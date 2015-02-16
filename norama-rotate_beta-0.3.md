@@ -1,6 +1,6 @@
 ## Overview
 
-The _norama-rotate_ software is used to apply a rotation transform to the panoramic sphere represented by the equirectangular mapping. This operation is typically used to align the mapping to a specific frame such as local earth frame. The rotation is performed according to _libgnomonic_ frame.
+The _norama-rotate_ software is used to apply a rotation transformation to the panoramic sphere represented by the equirectangular mapping. This operation is typically used to align the mapping to a specific frame such as local earth frame. The rotation is performed according to _libgnomonic_ frame.
 
 ## Usage
 
