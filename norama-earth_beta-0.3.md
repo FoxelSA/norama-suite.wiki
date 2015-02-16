@@ -1,6 +1,6 @@
 ## Overview
 
-The _norama-earth_ software performs queries on _libcsps_ in order to rectify panoramas according to local earth frame. In other words, this software takes advantage of orientation tracking of the camera through inertial devices in order to standardize orientation of the panoramas. Standardized panoramas are then more easy to use in more complex background.
+The _norama-earth_ software performs queries on _libcsps_ in order to rectify panoramas according to local earth frame. In other words, this software takes advantage of orientation tracking of the camera through inertial devices in order to standardize orientation of the panoramas. Standardized panoramas are then more easy to use in advanced contexts.
 
 ## Usage
 
