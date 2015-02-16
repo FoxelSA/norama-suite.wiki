@@ -18,7 +18,7 @@ CSPS related arguments and parameters :
 
     --path -p
 
-    Path to the CSPS directory structure containing CSPS processed data.
+    Path to CSPS directory structure.
 
     --cam-tag -c, --cam-mod -m
 
