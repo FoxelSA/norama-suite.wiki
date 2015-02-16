@@ -87,7 +87,7 @@ The following image gives the same for the second selected panorama :
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/earth-2.jpg?raw=true" width="512"> 
 </p>
 
-After orientation standardization through earth local frame alignment, one can see that the car is no more taken as reference frame.The middle of each corrected equirectangular mappings points toward north direction.
+After orientation standardization through earth local frame alignment, one can see that the car is no more taken as reference frame. The middle of corrected equirectangular mappings points now toward north direction.
 
 ## Compilation
 
