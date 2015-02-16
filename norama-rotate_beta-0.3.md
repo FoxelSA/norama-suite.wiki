@@ -58,7 +58,7 @@ Two angles are used to bring the scene horizon back on the horizon of the equire
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-rotate/jungfrau-rotated.jpg?raw=true" height="256" width="512"> 
 </p>
 
-Rotation transform on equirectangular mappings can also be used in other contexts, where a specific rotation is necessary as in frame alignment cases.
+Rotation transformation on equirectangular mappings can also be used in other contexts, where a specific rotation is necessary as in frame alignment cases.
 
 ## Compilation
 
