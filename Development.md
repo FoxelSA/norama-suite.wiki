@@ -14,10 +14,10 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.2 - Release 0.2 (v0.2)**
 
 * [Home page of release 0.2 (v0.2)](Home_v0.2)
-* [norama-direct](norama-direct)
-* [norama-invert](norama-invert)
-* [norama-rotate](norama-rotate)
-* [norama-view](norama-view)
+* [norama-direct](norama-direct_v0.2)
+* [norama-invert](norama-invert_v0.2)
+* [norama-rotate](norama-rotate_v0.2)
+* [norama-view](norama-view_v0.2)
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
