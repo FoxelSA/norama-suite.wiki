@@ -6,6 +6,11 @@
 * [norama-direct](norama-direct)
 * [norama-invert](norama-invert)
 
+
+&nbsp; Section : earth alignment
+
+* [norama-earth](norama-earth)
+
 &nbsp; Section : transformation tools
 
 * [norama-rotate](norama-rotate)
