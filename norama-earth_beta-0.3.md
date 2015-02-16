@@ -75,7 +75,7 @@ when the following image gives the panorama taken ten seconds after the previous
 
 One can see that the panorama are attached to the camera and then to the car on which it is fixed. As a results, the reference frame is the relative frame provided by the car. This can be seen on the equirectangular mapping on which the car as the same position even after the curve.
 
-Using orientation tracking through _libcsps_ through _norama-earth_ software, both panoramas are attached to earth local frame. The following image gives the first selected panorama after software correction : 
+Using orientation tracking provided by _libcsps_ through _norama-earth_ software, both panoramas are attached to earth local frame. The following image gives the first selected panorama after software correction : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-earth/earth-1.jpg?raw=true" width="512"> 
