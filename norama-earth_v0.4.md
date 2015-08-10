@@ -28,18 +28,19 @@ CSPS related arguments and parameters :
 
     --cam-tag -c, --cam-mod -m
 
-    CSPS-tag of the camera device and CSPS-module to consider for query
-    on CSPS, respectively.
+    CSPS-tag of the camera device and CSPS-module to consider for
+    query on CSPS, respectively.
 
     --imu-tag -i, --imu-mod -s
 
-    CSPS-tag of the IMU device and CSPS-module to consider for query on 
-    CSPS, respectively.
+    CSPS-tag of the IMU device and CSPS-module to consider for query
+    on CSPS, respectively.
 
     --second -u, --micro-second -v
 
-    Second and micro-second parts of the timestamp used to perform the
-    query on orientation that correspond to panorama capture time.
+    Second and micro-second parts of the timestamp used to perform
+    the query on orientation that correspond to panorama capture
+    time.
 
 <p align="justify">
 Interpolation method arguments and parameters : 
@@ -47,12 +48,24 @@ Interpolation method arguments and parameters :
 
     --interpolation -n
 
-    Interpolation method to use for output image computation. The possible
-    methods are : 
+    Interpolation method to use for output image computation. The
+    possible methods are : 
 
         bilinearf | bicubicf | bipenticf | bihepticf
 
     given in growing complexity order.
+
+<p align="justify">
+Image exportation options arguments and parameters are : 
+</p>
+
+    --export -q
+
+    Depending on the image exportation format, the parameter is
+    interpreted as exportation option. If output format is JPEG, the
+    parameter is interpreted as the quality (0-100). If the output
+    format is PNG, the parameter is interpreted as the compression
+    factor. For other format, this parameter is simply ignored.
 
 <p align="justify">
 The parallelization arguments and parameters are : 
