@@ -2,6 +2,7 @@
 
 <p align="justify">
 The <i>norama-rotate</i> software is used to apply a rotation transformation to the panoramic sphere represented by the equirectangular mapping. This operation is typically used to align the mapping to a specific frame such as local earth frame. The rotation is performed according to <i>libgnomonic</i> frame.
+</p>
 
 ## Usage
 
@@ -58,7 +59,7 @@ Finally, the help switch is :
 ## Demonstration
 
 <p align="justify">
-The software results are illustrated using the following equirectangular mapping of a panorama taken with an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) near the summit of the Jungfrau in Switzerland : 
+The software results are illustrated using the following equirectangular mapping of a panorama taken with an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> near the summit of the Jungfrau in Switzerland : 
 </p>
 
 <p align="center">
