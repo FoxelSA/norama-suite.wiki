@@ -120,7 +120,7 @@ The stream arguments and parameters are :
 Considering the projection arguments and parameters : 
 </p>
 
-    --apperture -u
+    --aperture -u
 
     Aperture angle, in degrees, of the projection. This parameter 
     is only considered by the aperture-specific algorithm.
