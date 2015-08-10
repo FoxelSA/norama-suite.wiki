@@ -1,8 +1,12 @@
 ## Development
 
+<p align="justify">
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
+</p>
 
-**Beta 0.3 - Release 0.3 (v0.3)**
+**Beta**
+
+**Release 0.3 (v0.3)**
 
 * [Home page of release 0.3 (v0.3)](Home)
 * [norama-direct](norama-direct)
@@ -11,7 +15,7 @@ This page gives access to development history. It gives the added features docum
 * [norama-rotate](norama-rotate)
 * [norama-view](norama-view)
 
-**Beta 0.2 - Release 0.2 (v0.2)**
+**Release 0.2 (v0.2)**
 
 * [Home page of release 0.2 (v0.2)](Home_v0.2)
 * [norama-direct](norama-direct_v0.2)
@@ -19,7 +23,7 @@ This page gives access to development history. It gives the added features docum
 * [norama-rotate](norama-rotate_v0.2)
 * [norama-view](norama-view_v0.2)
 
-**Beta 0.1 - Release 0.1 (v0.1)**
+**Release 0.1 (v0.1)**
 
 * [Home page of release 0.1 (v0.1)](Home_v0.1)
 * [norama-eqr2gnomo](norama-eqr2gnomo_v0.1)
