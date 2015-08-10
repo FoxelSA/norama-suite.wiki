@@ -1,4 +1,4 @@
-## Overview_v0.3
+## Overview
 
 The _norama-view_ software is designed to offer an interface for equirectangular mapping image rectilinear view. It allows to navigate on the mapping as if it was projected on a sphere in order to remove mapping distortions. This viewer can be considered as a gnomonic viewer for equirectangular mappings.
 
