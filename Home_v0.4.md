@@ -17,7 +17,7 @@ Each tool of the <i>norama-suite</i> are presented here considering the problem 
 Because the suite is interfaced with <i>libcsps</i>, it is able to take advantage of camera motion and orientation tracking. The following software computes panoramas that are aligned with earth local frame : 
 </p>
 
-* [Panorama earth alignment - norama-earth](norama-earth_v0.3)
+* [Panorama earth alignment - norama-earth](norama-earth_v0.4)
 
 <p align="justify">
 The following page documents the interface to mappings rotation transform : 
