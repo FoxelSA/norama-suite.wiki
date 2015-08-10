@@ -40,6 +40,10 @@ Interpolation method arguments and parameters :
     given in growing complexity order.
 
 <p align="justify">
+Image exportation options arguments and parameters are : 
+</p>
+
+<p align="justify">
 The parallelization arguments and parameters are : 
 </p>
 
