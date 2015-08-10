@@ -13,7 +13,7 @@ This page gives access to development history. It gives the added features docum
 * [norama-invert](norama-invert_v0.3)
 * [norama-earth](norama-earth_v0.3)
 * [norama-rotate](norama-rotate_v0.3)
-* [norama-view](norama-view)
+* [norama-view](norama-view_v0.3)
 
 **Release 0.2 (v0.2)**
 
