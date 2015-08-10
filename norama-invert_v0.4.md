@@ -12,10 +12,10 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
 
     --generic -N
 
-    This swicth indicates that the libgnomonic generic projection has
-    to be used. It follows that an equirectangular tile is provided as 
-    output. If this switch is given, the following parameters have to be
-    given : 
+    This swicth indicates that the libgnomonic generic projection
+    has to be used. It follows that an equirectangular tile is
+    provided as output. If this switch is given, the following 
+    parameters have to be given : 
 
         --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
         --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --elevation, 
@@ -25,10 +25,10 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
 
     --elphel -E
 
-    This switch indicates that the libgnomonic Elphel-specific projection
-    has to be used. It follows that an equirectangular tile is provided
-    as output. If this switch is given, the following parameters have to
-    be given : 
+    This switch indicates that the libgnomonic Elphel-specific
+    projection has to be used. It follows that an equirectangular
+    tile is provided as output. If this switch is given, the 
+    following parameters have to be given : 
 
         --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
         --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --heading,
@@ -38,10 +38,10 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
 
     --center -T
 
-    This switch indicates that the libgnomonic center-specific projection
-    has to be used. It follows that an equirectangular tile is provided
-    as output. If this switch is given, the following parameters have to
-    be given : 
+    This switch indicates that the libgnomonic center-specific
+    projection has to be used. It follows that an equirectangular
+    tile is provided as output. If this switch is given, the 
+    following parameters have to be given : 
 
         --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
         --tile-x, --tile-y, --azimuth, --elevation, --roll, --focal,
@@ -52,9 +52,9 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
     --complete -P
 
     This switch indicates that the libgnomonic apperture-specific
-    projection has to be used. It follows that an entire equirectangular
-    mapping is provided as output. If this switch is given, the following
-    parameters have to be given : 
+    projection has to be used. It follows that an entire 
+    equirectangular mapping is provided as output. If this switch is
+    given, the following parameters have to be given : 
 
         --eqr-width, --eqr-height (or --seed), --azimuth, --elevation, 
         --roll, --apperture
@@ -64,14 +64,14 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
     --force-rgb -F
 
     This switch force the input image to be interpreted as a three
-    chromatic layers image. It means that even a transparency channel
-    is provided with the input image, it will not be used.
+    chromatic layers image. It means that even a transparency
+    channel is provided with the input image, it will not be used.
 
     --clear -C
 
-    This switch indicates that the output buffer has to be initialized
-    befor projection. If a seed image is provided, it is then erased.
-    The clear color is set using : 
+    This switch indicates that the output buffer has to be 
+    initialized before projection. If a seed image is provided, it
+    is then erased. The clear color is set using : 
 
         --red, --green, --blue
 
@@ -87,30 +87,32 @@ The stream arguments and parameters are :
 
     --output -o
 
-    Path of the output equirectangular image, tile or entire mapping.
+    Path of the output equirectangular image, tile or entire
+    mapping.
 
     --seed -s
 
     Path of the equirectangular image to use as seed of the output  
-    equirectangular image. This allows to initialize the equirectangular
-    image in case the input image provides an alpha channel.
+    equirectangular image. This allows to initialize the 
+    equirectangular image in case the input image provides an alpha
+    channel.
 
     --eqr-width -k, --eqr-height -l
 
-    Size, in pixels, of the output equirectangular image to create. If a seed is
-    specified, those parameters are ignored.
+    Size, in pixels, of the output equirectangular image to create. 
+    If a seed is specified, those parameters are ignored.
 
     --map-width -W, --map-height -H
 
-    When an equirectangular tile is considered as output, the size, in pixels,
-    of the entire mapping from which it belong to has to be given through
-    those parameters.
+    When an equirectangular tile is considered as output, the size, 
+    in pixels, of the entire mapping from which it belong to has to
+    be given through those parameters.
 
     --tile-x -X, --tile-y -Y
 
-    When an equirectangular tile is considered as output, the position, in
-    pixels, of the top-left corner of the tile in the entire mapping has to
-    be given through those parameters.
+    When an equirectangular tile is considered as output, the
+    position, in pixels, of the top-left corner of the tile in the
+    entire mapping has to be given through those parameters.
 
 <p align="justify">
 Considering the projection arguments and parameters : 
@@ -118,31 +120,31 @@ Considering the projection arguments and parameters :
 
     --apperture -u
 
-    Apperture angle, in degrees, of the projection. This parameter is
-    only considered by the apperture-specific algorithm.
+    Apperture angle, in degrees, of the projection. This parameter
+    is only considered by the apperture-specific algorithm.
 
     --sight-x -x, --sight-y -y
 
-    Position on rectilinear tile, in floating pixels, of the center of the
-    gnomonic projection.
+    Position on rectilinear tile, in floating pixels, of the center 
+    of the gnomonic projection.
 
     --azimuth -a, --heading -d, --elevation -e, --roll -r
 
     Angular positions, in degrees, of the gnomonic projection center
     according to the mapped sphere. The heading angle has to be 
-    considered as an azimuth angle correction and it is only considered 
-    by the Elphel-specific projection.
+    considered as an azimuth angle correction and it is only 
+    considered by the Elphel-specific projection.
 
     --focal -f
 
-    Focal length of the recilinear input image, view as a virtual camera
-    sensor, given in millimeters.
+    Focal length of the recilinear input image, view as a virtual 
+    camera sensor, given in millimeters.
 
     --pixel -p
 
-    Pixel size of the rectilinear input image, view as a virtual camera
-    sensor, given in millimeter and assumed to be identical in both
-    directions.
+    Pixel size of the rectilinear input image, view as a virtual
+    camera sensor, given in millimeter and assumed to be identical
+    in both directions.
 
 <p align="justify">
 The interpolation method arguments and parameters are :
@@ -150,12 +152,24 @@ The interpolation method arguments and parameters are :
 
     --interpolation -n
 
-    Interpolation method to use for output image computation. The possible
-    methods are : 
+    Interpolation method to use for output image computation. The 
+    possible methods are : 
 
         bilinearf | bicubicf | bipenticf | bihepticf
 
     given in growing complexity order.
+
+<p align="justify">
+Image exportation options arguments and parameters are : 
+</p>
+
+    --export -q
+
+    Depending on the image exportation format, the parameter is
+    interpreted as exportation option. If output format is JPEG, the
+    parameter is interpreted as the quality (0-100). If the output
+    format is PNG, the parameter is interpreted as the compression
+    factor. For other format, this parameter is simply ignored.
 
 <p align="justify">
 The parallelization arguments and parameters are : 
