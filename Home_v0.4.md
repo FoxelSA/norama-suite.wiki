@@ -10,7 +10,7 @@ This software suite offers tools for numerical panoramas manipulation. Mostly de
 Each tool of the <i>norama-suite</i> are presented here considering the problem it solves as its documentation framework. The following pages are related to gnomonic projections and their implemented inverses : 
 </p>
 
-* [Gnomonic projections - norama-direct](norama-direct_v0.3)
+* [Gnomonic projections - norama-direct](norama-direct_v0.4)
 * [Inverted gnomonic projections - norama-invert](norama-invert_v0.4)
 
 <p align="justify">
