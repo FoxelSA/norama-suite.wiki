@@ -38,7 +38,7 @@ CSPS related arguments and parameters :
 
     --second -u, --micro-second -v
 
-    Second and micro-second parts of the timestamp used to perform
+    Second and micro-second parts of the timestamps used to perform
     the query on orientation that correspond to panorama capture
     time.
 
@@ -51,7 +51,7 @@ Interpolation method arguments and parameters :
     Interpolation method to use for output image computation. The
     possible methods are : 
 
-        bilinearf | bicubicf | bipenticf | bihepticf
+        bilinearf, bicubicf, bipenticf, bihepticf
 
     given in growing complexity order.
 
@@ -74,7 +74,7 @@ The parallelization arguments and parameters are :
     --threads -t
 
     This parameter is used to override the default thread count for
-    performence improvement.
+    performance improvement.
 
 <p align="justify">
 Finally, the help switch is : 
