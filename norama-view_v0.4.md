@@ -21,7 +21,7 @@ Parallelization arguments and parameters :
     --threads -t
 
     This parameter is used to override the default thread count for
-    performence improvement.
+    performance improvement.
 
 <p align="justify">
 The following optimization arguments and parameters can be considered : 
@@ -47,7 +47,7 @@ Finally, the help switch is :
     Display minimal usage summary.
 
 <p align="justify">
-The screen resolution can be manually set because <i>norama-view</i> does not manage multi-screen plateforms.
+The screen resolution can be manually set because <i>norama-view</i> does not manage multi-screen platforms.
 </p>
 
 ## Demonstration
