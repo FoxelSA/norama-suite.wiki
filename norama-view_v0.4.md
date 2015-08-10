@@ -1,12 +1,14 @@
 ## Overview
 
 <p align="justify">
-The _norama-view_ software is designed to offer an interface for equirectangular mapping image rectilinear view. It allows to navigate on the mapping as if it was projected on a sphere in order to remove mapping distortions. This viewer can be considered as a gnomonic viewer for equirectangular mappings.
+The <i>norama-view</i> software is designed to offer an interface for equirectangular mapping image rectilinear view. It allows to navigate on the mapping as if it was projected on a sphere in order to remove mapping distortions. This viewer can be considered as a gnomonic viewer for equirectangular mappings.
+</p>
 
 ## Usage
 
 <p align="justify">
-The _norama-view_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
+The <i>norama-view</i> software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
+</p>
 
     --input -i
 
@@ -14,6 +16,7 @@ The _norama-view_ software expects the following arguments and parameters. Start
 
 <p align="justify">
 Parallelization arguments and parameters : 
+</p>
 
     --threads -t
 
@@ -22,6 +25,7 @@ Parallelization arguments and parameters :
 
 <p align="justify">
 The following optimization arguments and parameters can be considered : 
+</p>
 
     --scale -s
 
@@ -35,19 +39,20 @@ The following optimization arguments and parameters can be considered :
 
 <p align="justify">
 Finally, the help switch is : 
+</p>
 
     --help -h
 
     Display minimal usage summary.
 
 <p align="justify">
-The screen resolution can be manually set because _norama-view_ does not manage multi-screen plateforms.
+The screen resolution can be manually set because <i>norama-view</i> does not manage multi-screen plateforms.
 </p>
 
 ## Demonstration
 
 <p align="justify">
-Considering the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+Considering the following equirectangular mapping <a href="http://totm.ch/"><i>(copyright (c) Didier Mouron under CC BY-SA license)</i></a> captured using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera : 
 </p>
 
 <p align="center">
@@ -63,7 +68,7 @@ the viewer allows to navigates through mouse as if the mapping where projected o
 </p>
 
 <p align="justify">
-In order to move the point of view, the mouse has to be moved maintaining the left click. Using the right click and moving the mouse vertically allows to change the field of view. The _R_ key can be used to reset both point and field of view when _F_ key only resets the field of view to its default value.
+In order to move the point of view, the mouse has to be moved maintaining the left click. Using the right click and moving the mouse vertically allows to change the field of view. The <i>R</i> key can be used to reset both point and field of view when <i>F</i> key only resets the field of view to its default value.
 </p>
 
 ## Compilation
@@ -75,7 +80,7 @@ The software binary can be build using its specific makefile by simply typing in
     $ make clean && make build [OPENMP=false]
 
 <p align="justify">
-The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
 </p>
 
     $ make clean-documentation && make documentation
