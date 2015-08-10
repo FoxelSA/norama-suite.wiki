@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>norama-invert</i> software offers the possibility to perform invert operation of every projection implemented in the <i>norama-direct</i> software. As a result, it usage is stricly the same as the <i>norama-direct</i> software except that input and output role of the considered images is swapped.
+The <i>norama-invert</i> software offers the possibility to perform invert operation of every projection implemented in the <i>norama-direct</i> software. As a result, its usage is strictly the same as the <i>norama-direct</i> software except that the input and output role of the considered images is swapped.
 </p>
 
 ## Usage
