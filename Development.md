@@ -9,11 +9,11 @@ This page gives access to development history. It gives the added features docum
 **Release 0.3 (v0.3)**
 
 * [Home page of release 0.3 (v0.3)](Home)
-* [norama-direct](norama-direct)
-* [norama-invert](norama-invert)
-* [norama-earth](norama-earth)
-* [norama-rotate](norama-rotate)
-* [norama-view](norama-view)
+* [norama-direct](norama-direct_v0.3)
+* [norama-invert](norama-invert_v0.3)
+* [norama-earth](norama-earth_v0.3)
+* [norama-rotate](norama-rotate_v0.3)
+* [norama-view](norama-view_v0.3)
 
 **Release 0.2 (v0.2)**
 
