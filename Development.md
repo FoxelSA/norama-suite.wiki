@@ -7,6 +7,7 @@ This page gives access to development history. It gives the added features docum
 **Beta 0.4 (b0.4)**
 
 * [Home page of release 0.4 (v0.4)](Home_v0.4)
+* [norama-direct](norama-direct_v0.4)
 * [norama-invert](norama-invert_v0.4)
 * [norama-earth](norama-earth_v0.4)
 * [norama-rotate](norama-rotate_v0.4)
