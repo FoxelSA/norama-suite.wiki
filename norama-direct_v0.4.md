@@ -1,12 +1,18 @@
 ## Overview
 
-The _norama-direct_ software allows to perform gnomonic projections to extract rectilinear images from equirectangular mappings or tiles of equirectangular mappings. This software is an interface to the projection algorithms offered by _libgnomonic_.
+<p align="justify">
+The <i>norama-direct</i> software allows to perform gnomonic projections to extract rectilinear images from equirectangular mappings or tiles of equirectangular mappings. This software is an interface to the projection algorithms offered by <i>libgnomonic</i>.
+</p>
 
-According to parameters and swicthes, the software can extract rectilinear images from tiles or entire mappings using different way to specifying the projection parameters, each corresponding to a simplification of the generic algorithm parameters specification.
+<p align="justify">
+According to parameters and switches, the software can extract rectilinear images from tiles or entire mappings using different way to specifying the projection parameters, each corresponding to a simplification of the generic algorithm parameters specification.
+</p>
 
 ## Usage
 
-The _norama-direct_ software expects the following switches, arguments and parameters. Starting with the execution switches : 
+<p align="justify">
+The <i>norama-direct</i> software expects the following switches, arguments and parameters. Starting with the execution switches : 
+</p>
 
     --generic -N
 
@@ -74,7 +80,9 @@ The _norama-direct_ software expects the following switches, arguments and param
 
     parameters.
 
+<p align="justify">
 The stream arguments and parameters are : 
+</p>
 
     --input -i
 
@@ -107,7 +115,9 @@ The stream arguments and parameters are :
     pixels, of the top-left corner of the tile in the entire mapping has to
     be given through those parameters.
 
+<p align="justify">
 Considering the projection arguments and parameters : 
+</p>
 
     --apperture -u
 
@@ -136,7 +146,9 @@ Considering the projection arguments and parameters :
     Pixel size of the rectilinear image, view as a virtual camera sensor,
     given in millimeter and assumed to be identical in both directions.
 
-The interpolation method arguments and parameters are :
+<p align="justify">
+The interpolation method arguments and parameters are : 
+</p>
 
     --interpolation -n
 
@@ -147,14 +159,18 @@ The interpolation method arguments and parameters are :
 
     given in growing complexity order.
 
+<p align="justify">
 The parallelization arguments and parameters are : 
+</p>
 
     --threads -t
 
     This parameter is used to override the default thread count for
     performence improvement.
 
+<p align="justify">
 Finally, the help switch is : 
+</p>
 
     --help -h
 
@@ -162,31 +178,43 @@ Finally, the help switch is :
 
 ## Demonstration
 
-As demonstration, we consider the apperture-specific projection algorithm throught the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+<p align="justify">
+As demonstration, we consider the apperture-specific projection algorithm through the following equirectangular mapping <a href="http://totm.ch/"><i>(copyright (c) Didier Mouron under CC BY-SA license)</i></a> captured using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-direct/equirectangular.jpg?raw=true" width="512"> 
 </p>
 
-Considering an _azmiuth_ angle of _90_ degrees, a _elevation_ angle of _22_ degrees, a _roll_ angle of _11_ degrees and an apperture parameter of _90_ degrees, the follwing rectilinear image is extracted : 
+<p align="justify">
+Considering an <i>azmiuth</i> angle of <i>90</i> degrees, a <i>elevation</i> angle of <i>22</i> degrees, a <i>roll</i> angle of <i>11</i> degrees and an apperture parameter of <i>90</i> degrees, the follwing rectilinear image is extracted : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-direct/rectilinear.jpg?raw=true" width="256"> 
 </p>
 
-A fast _bipentic_ interpolation was considered to generates the previous image. The other projection algorithms work the same except that a correlation is introduced between gnomonic center angular position and the position (and the size) of the tile in the entire mapping from which it is extracted.
+<p align="justify">
+A fast <i>bipentic</i> interpolation was considered to generates the previous image. The other projection algorithms work the same except that a correlation is introduced between gnomonic center angular position and the position (and the size) of the tile in the entire mapping from which it is extracted.
+</p>
 
 ## Compilation
 
+<p align="justify">
 The software binary can be build using its specific makefile by simply typing in its base directory :
+</p>
 
     $ make clean && make build [OPENMP=false]
 
-The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+<p align="justify">
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
+</p>
 
     $ make clean-documentation && make documentation
 
-To install or uninstall the binaries on the local computer, use the commands :
+<p align="justify">
+To install or uninstall the binaries on the local computer, use the commands : 
+</p>
 
     # make install
     # make uninstall
