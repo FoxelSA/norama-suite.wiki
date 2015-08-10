@@ -17,9 +17,9 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
     provided as output. If this switch is given, the following 
     parameters have to be given : 
 
-        --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
-        --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --elevation, 
-        --roll, --focal, --pixel
+        --eqr-width, --eqr-height (or --seed), --map-width, 
+        --map-height, --sight-x, --sight-y, --tile-x, --tile-y, 
+        --azimuth, --elevation, --roll, --focal, --pixel
 
     in order to perform the projection.
 
@@ -30,9 +30,9 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
     tile is provided as output. If this switch is given, the 
     following parameters have to be given : 
 
-        --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
-        --sight-x, --sight-y, --tile-x, --tile-y, --azimuth, --heading,
-        --elevation, --roll, --focal, --pixel
+        --eqr-width, --eqr-height (or --seed), --map-width, 
+        --map-height, --sight-x, --sight-y, --tile-x, --tile-y,
+        --azimuth, --heading, --elevation, --roll, --focal, --pixel
 
     in order to perform the projection.
 
@@ -43,9 +43,9 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
     tile is provided as output. If this switch is given, the 
     following parameters have to be given : 
 
-        --eqr-width, --eqr-height (or --seed), --map-width, --map-height,
-        --tile-x, --tile-y, --azimuth, --elevation, --roll, --focal,
-        --pixel
+        --eqr-width, --eqr-height (or --seed), --map-width, 
+        --map-height, --tile-x, --tile-y, --azimuth, --elevation,
+        --roll, --focal, --pixel
 
     in order to perform the projection.
 
@@ -56,8 +56,8 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
     equirectangular mapping is provided as output. If this switch is
     given, the following parameters have to be given : 
 
-        --eqr-width, --eqr-height (or --seed), --azimuth, --elevation, 
-        --roll, --apperture
+        --eqr-width, --eqr-height (or --seed), --azimuth, 
+        --elevation, --roll, --apperture
 
     in order to perform the projection.
 
@@ -137,13 +137,13 @@ Considering the projection arguments and parameters :
 
     --focal -f
 
-    Focal length of the recilinear input image, view as a virtual 
-    camera sensor, given in millimeters.
+    Focal length of the rectilinear input image, view as a virtual 
+    camera sensor, given in millimetres.
 
     --pixel -p
 
     Pixel size of the rectilinear input image, view as a virtual
-    camera sensor, given in millimeter and assumed to be identical
+    camera sensor, given in millimetre and assumed to be identical
     in both directions.
 
 <p align="justify">
