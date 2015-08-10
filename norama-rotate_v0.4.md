@@ -35,7 +35,7 @@ Interpolation method arguments and parameters :
     Interpolation method to use for output image computation. The
     possible methods are : 
 
-        bilinearf | bicubicf | bipenticf | bihepticf
+        bilinearf, bicubicf, bipenticf, bihepticf
 
     given in growing complexity order.
 
