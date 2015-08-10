@@ -23,7 +23,7 @@ Because the suite is interfaced with <i>libcsps</i>, it is able to take advantag
 The following page documents the interface to mappings rotation transform : 
 </p>
 
-* [Equirectangular mapping rotation - norama-rotate](norama-rotate_v0.3)
+* [Equirectangular mapping rotation - norama-rotate](norama-rotate_v0.4)
 
 <p align="justify">
 Finally, the suite comes with a panorama viewer documented on the following page : 
