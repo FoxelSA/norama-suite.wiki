@@ -43,6 +43,14 @@ Interpolation method arguments and parameters :
 Image exportation options arguments and parameters are : 
 </p>
 
+    --export -q
+
+    Depending on the image exportation format, the parameter is
+    interpreted as exportation option. If output format is JPEG, the
+    parameter is interpreted as the quality (0-100). If the output
+    format is PNG, the parameter is interpreted as the compression
+    factor. For other format, this parameter is simply ignored.
+
 <p align="justify">
 The parallelization arguments and parameters are : 
 </p>
