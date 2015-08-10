@@ -1,4 +1,4 @@
-## Overview - norama-suite 0.3
+## Overview - norama-suite 0.4
 
 <p align="justify">
 This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to <i>libgnomonic</i> and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. The <i>norama-suite</i> is also interfaced with <i>libcsps</i> in order to take advantage of camera motion tracking to operate and align panoramas on earth. Il also comes with a panorama viewer to complete the suite.
@@ -29,7 +29,7 @@ The following page documents the interface to mappings rotation transform :
 Finally, the suite comes with a panorama viewer documented on the following page : 
 </p>
 
-* [Panorama viewer - norama-view](norama-view_v0.3)
+* [Panorama viewer - norama-view](norama-view_v0.4)
 
 <p align="justify">
 More information about frame and rotation matrix used in projection and transformation algorithms can be found in the <a href="htps://github.com/FoxelSA/libgnomonic/wiki"><i>libgnomonic</i></a> documentation.
