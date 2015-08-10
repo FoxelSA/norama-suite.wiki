@@ -12,7 +12,7 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
 
     --generic -N
 
-    This swicth indicates that the libgnomonic generic projection
+    This switch indicates that the libgnomonic generic projection
     has to be used. It follows that an equirectangular tile is
     provided as output. If this switch is given, the following 
     parameters have to be given : 
@@ -51,13 +51,13 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
 
     --complete -P
 
-    This switch indicates that the libgnomonic apperture-specific
+    This switch indicates that the libgnomonic aperture-specific
     projection has to be used. It follows that an entire 
     equirectangular mapping is provided as output. If this switch is
     given, the following parameters have to be given : 
 
         --eqr-width, --eqr-height (or --seed), --azimuth, 
-        --elevation, --roll, --apperture
+        --elevation, --roll, --aperture
 
     in order to perform the projection.
 
@@ -118,10 +118,10 @@ The stream arguments and parameters are :
 Considering the projection arguments and parameters : 
 </p>
 
-    --apperture -u
+    --aperture -u
 
-    Apperture angle, in degrees, of the projection. This parameter
-    is only considered by the apperture-specific algorithm.
+    Aperture angle, in degrees, of the projection. This parameter
+    is only considered by the aperture-specific algorithm.
 
     --sight-x -x, --sight-y -y
 
@@ -155,7 +155,7 @@ The interpolation method arguments and parameters are :
     Interpolation method to use for output image computation. The 
     possible methods are : 
 
-        bilinearf | bicubicf | bipenticf | bihepticf
+        bilinearf, bicubicf, bipenticf, bihepticf
 
     given in growing complexity order.
 
@@ -178,7 +178,7 @@ The parallelization arguments and parameters are :
     --threads -t
 
     This parameter is used to override the default thread count for
-    performence improvement.
+    performance improvement.
 
 <p align="justify">
 Finally, the help switch is : 
