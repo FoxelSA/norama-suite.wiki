@@ -31,7 +31,7 @@ Interpolation method arguments and parameters :
 </p>
 
     --interpolation -n
-    
+
     Interpolation method to use for output image computation. The
     possible methods are : 
 
