@@ -32,8 +32,8 @@ Interpolation method arguments and parameters :
 
     --interpolation -n
 
-    Interpolation method to use for output image computation. The possible
-    methods are : 
+    Interpolation method to use for output image computation. The
+    possible methods are : 
 
         bilinearf | bicubicf | bipenticf | bihepticf
 
