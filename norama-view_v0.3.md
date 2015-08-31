@@ -21,7 +21,7 @@ Parallelization arguments and parameters :
     --threads -t
 
     This parameter is used to override the default thread count for
-    performence improvement.
+    performance improvement.
 
 <p align="justify">
 The following optimization arguments and parameters can be considered : 
