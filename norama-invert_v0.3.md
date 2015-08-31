@@ -177,7 +177,7 @@ Finally, the help switch is :
 ## Demonstration
 
 <p align="justify">
-For the demonstration, we consider the following equirectangular mapping <a href="(http://totm.ch/"><i>(copyright (c) Didier Mouron under CC BY-SA license)</i></a> captured using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera : 
+For the demonstration, we consider the following equirectangular mapping <a href="http://totm.ch/"><i>(copyright (c) Didier Mouron under CC BY-SA license)</i></a> captured using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera : 
 </p>
 
 <p align="center">
