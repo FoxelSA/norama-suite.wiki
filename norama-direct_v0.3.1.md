@@ -201,7 +201,7 @@ As demonstration, we consider the aperture-specific projection algorithm through
 </p>
 
 <p align="justify">
-Considering an <i>azmiuth</i> angle of <i>90</i> degrees, a <i>elevation</i> angle of <i>22</i> degrees, a <i>roll</i> angle of <i>11</i> degrees and an aperture parameter of <i>90</i> degrees, the following rectilinear image is extracted : 
+Considering an <i>azimuth</i> angle of <i>90</i> degrees, a <i>elevation</i> angle of <i>22</i> degrees, a <i>roll</i> angle of <i>11</i> degrees and an aperture parameter of <i>90</i> degrees, the following rectilinear image is extracted : 
 </p>
 
 <p align="center">
