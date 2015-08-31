@@ -39,7 +39,7 @@ CSPS related arguments and parameters :
 
     --second -u, --micro-second -v
 
-    Second and micro-second parts of the timestamp used to perform
+    Second and micro-second parts of the timestamps used to perform
     the query on orientation that correspond to panorama capture
     time.
 
