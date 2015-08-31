@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>norama-invert</i> software offers the possibility to perform invert operation of every projection implemented in the <i>norama-direct</i> software. As a result, it usage is stricly the same as the <i>norama-direct</i> software except that input and output role of the considered images is swapped.
+The <i>norama-invert</i> software offers the possibility to perform invert operation of every projection implemented in the <i>norama-direct</i> software. As a result, it usage is strictly the same as the <i>norama-direct</i> software except that input and output role of the considered images is swapped.
 </p>
 
 ## Usage
@@ -12,7 +12,7 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
 
     --generic -N
 
-    This swicth indicates that the libgnomonic generic projection
+    This switch indicates that the libgnomonic generic projection
     has to be used. It follows that an equirectangular tile is
     provided as output. If this switch is given, the following
     parameters have to be given : 
@@ -137,13 +137,13 @@ Considering the projection arguments and parameters :
 
     --focal -f
 
-    Focal length of the recilinear input image, view as a virtual
-    camera sensor, given in millimeters.
+    Focal length of the rectilinear input image, view as a virtual
+    camera sensor, given in millimetres.
 
     --pixel -p
 
     Pixel size of the rectilinear input image, view as a virtual
-    camera sensor, given in millimeter and assumed to be identical
+    camera sensor, given in millimetres and assumed to be identical
     in both directions.
 
 <p align="justify">
