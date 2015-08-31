@@ -69,9 +69,9 @@ The <i>norama-invert</i> software expects the following switches, arguments and 
 
     --clear -C
 
-    This switch indicates that the output buffer has to be 
-    initialized before projection. If a seed image is provided, it
-    is then erased. The clear color is set using : 
+    This switch force the output buffer to be initialized before
+    projection computation. If a seed image is provided, it is then
+    erased. The clear color is set using : 
 
         --red, --green, --blue
 
