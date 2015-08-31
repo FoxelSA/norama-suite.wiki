@@ -46,7 +46,7 @@ The parallelization arguments and parameters are :
     --threads -t
 
     This parameter is used to override the default thread count for
-    performence improvement.
+    performance improvement.
 
 <p align="justify">
 Finally, the help switch is : 
