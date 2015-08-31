@@ -1,10 +1,14 @@
 ## Overview
 
-The _norama-invert_ software offers the possibility to perform invert operation of every projection implemented in the _norama-direct_ software. As a result, it usage is stricly the same as the _norama-direct_ software except that input and output role of the considered images is swapped.
+<p align="justify">
+The <i>norama-invert</i> software offers the possibility to perform invert operation of every projection implemented in the <i>norama-direct</i> software. As a result, it usage is stricly the same as the <i>norama-direct</i> software except that input and output role of the considered images is swapped.
+</p>
 
 ## Usage
 
-The _norama-invert_ software expects the following switches, arguments and parameters. Starting with the execution switches : 
+<p align="justify">
+The <i>norama-invert</i> software expects the following switches, arguments and parameters. Starting with the execution switches : 
+</p>
 
     --generic -N
 
@@ -73,7 +77,9 @@ The _norama-invert_ software expects the following switches, arguments and param
 
     parameters.
 
+<p align="justify">
 The stream arguments and parameters are : 
+</p>
 
     --input -i
 
@@ -106,7 +112,9 @@ The stream arguments and parameters are :
     pixels, of the top-left corner of the tile in the entire mapping has to
     be given through those parameters.
 
+<p align="justify">
 Considering the projection arguments and parameters : 
+</p>
 
     --apperture -u
 
@@ -136,7 +144,9 @@ Considering the projection arguments and parameters :
     sensor, given in millimeter and assumed to be identical in both
     directions.
 
+<p align="justify">
 The interpolation method arguments and parameters are :
+</p>
 
     --interpolation -n
 
@@ -147,14 +157,18 @@ The interpolation method arguments and parameters are :
 
     given in growing complexity order.
 
+<p align="justify">
 The parallelization arguments and parameters are : 
+</p>
 
     --threads -t
 
     This parameter is used to override the default thread count for
     performence improvement.
 
+<p align="justify">
 Finally, the help switch is : 
+</p>
 
     --help -h
 
@@ -162,43 +176,59 @@ Finally, the help switch is :
 
 ## Demonstration
 
-For the demonstration, we consider the following equirectangular mapping [_(copyright (c) Didier Mouron under CC BY-SA license)_](http://totm.ch/) captured using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+<p align="justify">
+For the demonstration, we consider the following equirectangular mapping <a href="(http://totm.ch/"><i>(copyright (c) Didier Mouron under CC BY-SA license)</i></a> captured using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-invert/equirectangular.jpg?raw=true" width="512"> 
 </p>
 
-The goal is here to use both _norama-direct_ and _norama-invert_ softwares to perform an edition of the mapping in the area where mapping distortions are the worst. The idea is to remove the tripod of the camera. The following rectilinear image is then computed with an _elevation_ angle of minus _90_ degrees : 
+<p align="justify">
+The goal is here to use both <i>norama-direct</i> and <i>norama-invert</i> softwares to perform an edition of the mapping in the area where mapping distortions are the worst. The idea is to remove the tripod of the camera. The following rectilinear image is then computed with an <i>elevation</i> angle of minus <i>90</i> degrees : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-invert/rectilinear.jpg?raw=true" width="256"> 
 </p>
 
+<p align="justify">
 The tripod removal is performed on the rectilinear image, that cancel the distortion of the mapping, as illustrated on the following image : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-invert/rectilinear-edit.jpg?raw=true" width="256"> 
 </p>
 
-Using the _norama-invert_ software, the edited rectilinear image is considered as input image and is drawn back in the original mapping : 
+<p align="justify">
+Using the <i>norama-invert</i> software, the edited rectilinear image is considered as input image and is drawn back in the original mapping : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/norama-suite/blob/master/doc/image/release-v0_3/norama-invert/equirectangular-edit.jpg?raw=true" width="512"> 
 </p>
 
+<p align="justify">
 For this last operation, the original equirectangular mapping is considered as output image seed. As a result, it is not necessary to provide the output image resolution, implicitly given by the seed image. Moreover, the invert projection parameters are the strict same as the parameters used for rectilinear image computation.
+</p>
 
 ## Compilation
 
+<p align="justify">
 The software binary can be build using its specific makefile by simply typing in its base directory :
+</p>
 
     $ make clean && make build [OPENMP=false]
 
-The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+<p align="justify">
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
+</p>
 
     $ make clean-documentation && make documentation
 
+<p align="justify">
 To install or uninstall the binaries on the local computer, use the commands :
+</p>
 
     # make install
     # make uninstall
