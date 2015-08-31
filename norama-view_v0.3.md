@@ -30,12 +30,13 @@ The following optimization arguments and parameters can be considered :
     --scale -s
 
     This parameter allows to decrease, or increase, the size of the
-    display buffer. This can be used to decrease the computation load.
+    display buffer. This can be used to decrease the computation
+    load.
 
     --width -x, --height -y
 
-    Those parameters allow to manually specify the screen resolution that
-    imply the size of the display buffer.
+    Those parameters allow to manually specify the screen resolution
+    that imply the size of the display buffer.
 
 <p align="justify">
 Finally, the help switch is : 
