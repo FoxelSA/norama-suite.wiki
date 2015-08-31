@@ -12,6 +12,7 @@ The <i>norama-earth</i> software expects the following arguments and parameters.
 
     --input -a
 
+
     Path of the equirectangular input image file.
 
     --output -b
@@ -28,18 +29,19 @@ CSPS related arguments and parameters :
 
     --cam-tag -c, --cam-mod -m
 
-    CSPS-tag of the camera device and CSPS-module to consider for query
-    on CSPS, respectively.
+    CSPS-tag of the camera device and CSPS-module to consider for
+    query on CSPS, respectively.
 
     --imu-tag -i, --imu-mod -s
 
-    CSPS-tag of the IMU device and CSPS-module to consider for query on 
-    CSPS, respectively.
+    CSPS-tag of the IMU device and CSPS-module to consider for query
+    on CSPS, respectively.
 
     --second -u, --micro-second -v
 
-    Second and micro-second parts of the timestamp used to perform the
-    query on orientation that correspond to panorama capture time.
+    Second and micro-second parts of the timestamp used to perform
+    the query on orientation that correspond to panorama capture
+    time.
 
 <p align="justify">
 Interpolation method arguments and parameters :
@@ -47,8 +49,8 @@ Interpolation method arguments and parameters :
 
     --interpolation -n
 
-    Interpolation method to use for output image computation. The possible
-    methods are : 
+    Interpolation method to use for output image computation. The
+    possible methods are : 
 
         bilinearf | bicubicf | bipenticf | bihepticf
 
