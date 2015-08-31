@@ -16,7 +16,7 @@ The <i>norama-direct</i> software expects the following switches, arguments and 
 
     --generic -N
 
-    This swicth indicates that the libgnomonic generic projection
+    This switch indicates that the libgnomonic generic projection
     has to be used. It follows that an equirectangular tile is 
     waited as input. If this switch is given, the following 
     parameters have to be given : 
@@ -121,8 +121,8 @@ Considering the projection arguments and parameters :
 
     --apperture -u
 
-    Apperture angle, in degrees, of the projection. This parameter
-    is only considered by the apperture-specific algorithm.
+    Aperture angle, in degrees, of the projection. This parameter
+    is only considered by the aperture-specific algorithm.
 
     --sight-x -x, --sight-y -y
 
@@ -138,13 +138,13 @@ Considering the projection arguments and parameters :
 
     --focal -f
 
-    Focal length of the recilinear image, view as a virtual camera
-    sensor, given in millimeters.
+    Focal length of the rectilinear image, view as a virtual camera
+    sensor, given in millimetres.
 
     --pixel -p
 
     Pixel size of the rectilinear image, view as a virtual camera
-    sensor, given in millimeter and assumed to be identical in both
+    sensor, given in millimetres and assumed to be identical in both
     directions.
 
 <p align="justify">
@@ -167,7 +167,7 @@ The parallelization arguments and parameters are :
     --threads -t
 
     This parameter is used to override the default thread count for
-    performence improvement.
+    performance improvement.
 
 <p align="justify">
 Finally, the help switch is : 
@@ -180,7 +180,7 @@ Finally, the help switch is :
 ## Demonstration
 
 <p align="justify">
-As demonstration, we consider the apperture-specific projection algorithm throught the following equirectangular mapping <a href="http://totm.ch/"><i>(copyright (c) Didier Mouron under CC BY-SA license)</i></a> captured using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera : 
+As demonstration, we consider the aperture-specific projection algorithm through the following equirectangular mapping <a href="http://totm.ch/"><i>(copyright (c) Didier Mouron under CC BY-SA license)</i></a> captured using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera : 
 </p>
 
 <p align="center">
@@ -188,7 +188,7 @@ As demonstration, we consider the apperture-specific projection algorithm throug
 </p>
 
 <p align="justify">
-Considering an <i>azmiuth</i> angle of <i>90</i> degrees, a <i>elevation</i> angle of <i>22</i> degrees, a <i>roll</i> angle of <i>11</i> degrees and an aperture parameter of <i>90</i> degrees, the following rectilinear image is extracted : 
+Considering an <i>azimuth</i> angle of <i>90</i> degrees, a <i>elevation</i> angle of <i>22</i> degrees, a <i>roll</i> angle of <i>11</i> degrees and an aperture parameter of <i>90</i> degrees, the following rectilinear image is extracted : 
 </p>
 
 <p align="center">
