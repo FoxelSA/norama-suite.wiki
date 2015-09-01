@@ -3,17 +3,17 @@
 
 &nbsp; Section : projection tools
 
-* [norama-direct](norama-direct_v0.3)
-* [norama-invert](norama-invert_v0.3)
+* [norama-direct (v0.3.1)](norama-direct_v0.3.1)
+* [norama-invert (v0.3.1)](norama-invert_v0.3.1)
 
 
 &nbsp; Section : earth alignment
 
-* [norama-earth](norama-earth_v0.3)
+* [norama-earth (v0.3.1)](norama-earth_v0.3.1)
 
 &nbsp; Section : transformation tools
 
-* [norama-rotate](norama-rotate_v0.3)
+* [norama-rotate (v0.3.1)](norama-rotate_v0.3.1)
 
 &nbsp; Section : display tools
 
