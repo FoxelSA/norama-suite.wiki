@@ -1,4 +1,4 @@
-## Overview - norama-suite 0.3
+## Overview - norama-suite 0.3 (v0.3.1)
 
 <p align="justify">
 This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to <i>libgnomonic</i> and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. The <i>norama-suite</i> is also interfaced with <i>libcsps</i> in order to take advantage of camera motion tracking to operate and align panoramas on earth. It also comes with a panorama viewer to complete the suite.
@@ -10,20 +10,20 @@ This software suite offers tools for numerical panoramas manipulation. Mostly de
 Each tool of the <i>norama-suite</i> are presented here considering the problem it solves as its documentation framework. The following pages are related to gnomonic projections and their implemented inverses : 
 </p>
 
-* [Gnomonic projections - norama-direct](norama-direct_v0.3)
-* [Inverted gnomonic projections - norama-invert](norama-invert_v0.3)
+* [Gnomonic projections - norama-direct](norama-direct_v0.3) - [(v0.3.1)](norama-direct_v0.3.1)
+* [Inverted gnomonic projections - norama-invert](norama-invert_v0.3) - [(v0.3.1)](norama-invert_v0.3.1)
 
 <p align="justify">
 Because the suite is interfaced with <i>libcsps</i>, it is able to take advantage of camera motion and orientation tracking. The following software computes panoramas that are aligned with earth local frame : 
 </p>
 
-* [Panorama earth alignment - norama-earth](norama-earth_v0.3)
+* [Panorama earth alignment - norama-earth](norama-earth_v0.3) - [(v0.3.1)](norama-earth_v0.3.1)
 
 <p align="justify">
 The following page documents the interface to mappings rotation transform : 
 </p>
 
-* [Equirectangular mapping rotation - norama-rotate](norama-rotate_v0.3)
+* [Equirectangular mapping rotation - norama-rotate](norama-rotate_v0.3) - [(v0.3.1)](norama-rotate_v0.3.1)
 
 <p align="justify">
 Finally, the suite comes with a panorama viewer documented on the following page : 
@@ -38,7 +38,7 @@ More information about frame and rotation matrix used in projection and transfor
 ## Development
 
 <p align="justify">
-The <i>norama-suite</i> current release is 0.3 (v0.3). The master branch contains the current beta version. Read the <a href="https://github.com/FoxelSA/norama-suite/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
+The <i>norama-suite</i> current release is 0.3.1 (v0.3.1). The master branch contains the current beta version. Read the <a href="https://github.com/FoxelSA/norama-suite/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
 </p>
 
 ## Dependencies
@@ -79,7 +79,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/norama-suite.git --recursive
     $ cd norama-suite
-    $ git checkout v0.3
+    $ git checkout v0.3.1
 
 <p align="justify">
 To build sub-modules and binaries with make, use the command : 
