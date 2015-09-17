@@ -1,4 +1,4 @@
-## Overview - norama-suite 0.3 (v0.3.1)
+## Overview - norama-suite 0.3 (v0.3.2)
 
 <p align="justify">
 This software suite offers tools for numerical panoramas manipulation. Mostly designed for equirectangular mappings, its role is to provide an interface to <i>libgnomonic</i> and its algorithms. It then offers an interface to projection and transformation features implemented in the gnomonic library. The <i>norama-suite</i> is also interfaced with <i>libcsps</i> in order to take advantage of camera motion tracking to operate and align panoramas on earth. It also comes with a panorama viewer to complete the suite.
@@ -38,7 +38,7 @@ More information about frame and rotation matrix used in projection and transfor
 ## Development
 
 <p align="justify">
-The <i>norama-suite</i> current release is 0.3.1 (v0.3.1). The master branch contains the current beta version. Read the <a href="https://github.com/FoxelSA/norama-suite/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
+The <i>norama-suite</i> current release is 0.3.2 (v0.3.2). The master branch contains the current beta version. Read the <a href="https://github.com/FoxelSA/norama-suite/wiki/Development">development logs</a> for more information and documentation about the current state of the master branch.
 </p>
 
 ## Dependencies
@@ -79,7 +79,7 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/norama-suite.git --recursive
     $ cd norama-suite
-    $ git checkout v0.3.1
+    $ git checkout v0.3.2
 
 <p align="justify">
 To build sub-modules and binaries with make, use the command : 
