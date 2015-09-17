@@ -10,20 +10,20 @@ This software suite offers tools for numerical panoramas manipulation. Mostly de
 Each tool of the <i>norama-suite</i> are presented here considering the problem it solves as its documentation framework. The following pages are related to gnomonic projections and their implemented inverses : 
 </p>
 
-* [Gnomonic projections - norama-direct](norama-direct_v0.3) - [(v0.3.1)](norama-direct_v0.3.1)
-* [Inverted gnomonic projections - norama-invert](norama-invert_v0.3) - [(v0.3.1)](norama-invert_v0.3.1)
+* [Gnomonic projections - norama-direct](norama-direct_v0.3.1) - [(v0.3)](norama-direct_v0.3)
+* [Inverted gnomonic projections - norama-invert](norama-invert_v0.3.1) - [(v0.3)](norama-invert_v0.3)
 
 <p align="justify">
 Because the suite is interfaced with <i>libcsps</i>, it is able to take advantage of camera motion and orientation tracking. The following software computes panoramas that are aligned with earth local frame : 
 </p>
 
-* [Panorama earth alignment - norama-earth](norama-earth_v0.3) - [(v0.3.1)](norama-earth_v0.3.1)
+* [Panorama earth alignment - norama-earth](norama-earth_v0.3.1) - [(v0.3)](norama-earth_v0.3)
 
 <p align="justify">
 The following page documents the interface to mappings rotation transform : 
 </p>
 
-* [Equirectangular mapping rotation - norama-rotate](norama-rotate_v0.3) - [(v0.3.1)](norama-rotate_v0.3.1)
+* [Equirectangular mapping rotation - norama-rotate](norama-rotate_v0.3.1) - [(v0.3)](norama-rotate_v0.3)
 
 <p align="justify">
 Finally, the suite comes with a panorama viewer documented on the following page : 
